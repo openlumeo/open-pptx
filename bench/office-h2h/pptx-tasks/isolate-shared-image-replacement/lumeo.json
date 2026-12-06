@@ -1,0 +1,15 @@
+{
+  "note": "Paths are relative to the runner's working directory (bench/office-h2h): the task's image inputs inside the fresh task root that run_pptx_tasks.py creates. The four logos share ppt/media/image.png; s7's two logos even share one relationship, so replace_image gives the left one a relationship of its own.",
+  "ops": [
+    {
+      "op": "replace_image",
+      "target": {"slide": "Partner overview", "shape": "Primary partner logo"},
+      "path": "work/pptx-tasks/isolate-shared-image-replacement/lumeo/app/eval_fixtures/pptx/replacement_same_format.png"
+    },
+    {
+      "op": "replace_image",
+      "target": {"slide": "s7", "shape": "Regional partner logo"},
+      "path": "work/pptx-tasks/isolate-shared-image-replacement/lumeo/app/eval_fixtures/pptx/regional-logo.jpg"
+    }
+  ]
+}

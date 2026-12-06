@@ -1,0 +1,30 @@
+{
+  "host_python": "3.9.6",
+  "impress": "not available: a build of the first two layers of a Paper pptx task Dockerfile with --network=none found no cached layer (the apt step needs the network), so nothing was downloaded",
+  "lumeo": {
+    "cli_version": "lumeo-office 0.1.0",
+    "engine_dirty": false,
+    "git_head": "02f62244f5ce33b175b3fe9441535c243c3ba082",
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  },
+  "machine": {
+    "arch": "arm64",
+    "cores": "12",
+    "cpu": "Apple M3 Pro",
+    "macos": "27.0.1",
+    "memory_bytes": 38654705664,
+    "os": "Darwin 27.0.0"
+  },
+  "paper_office_evals_head": "508cadef9230b18bae80c02b71154cccc0adda98",
+  "paper_pptx": {
+    "packages": [
+      "lxml==6.1.3",
+      "paper-pptx==0.2.1",
+      "pillow==13.0.0",
+      "typing_extensions==4.16.0",
+      "xlsxwriter==3.3.2"
+    ],
+    "paper_version": "0.2.1 1.0.2",
+    "python": "3.13.15"
+  }
+}

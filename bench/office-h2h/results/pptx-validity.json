@@ -1,0 +1,1996 @@
+{
+  "controls": {
+    "REPO/tests/corpus/paper-evals/appearance-preserving-slide-handoff--leadership-review.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/cross-deck-slide-import--eval_fixture_pair_destination.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/cross-deck-slide-import--eval_fixture_pair_source.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/group-aware-shape-targeting--eval_fixture_01_perception.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/isolate-shared-image-replacement--eval_fixture_03_objects.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--appearance-preserving-slide-handoff--partner-launch.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--revision-review--brand-after.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--revision-review--brand-before.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--revision-review--handoff-after.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--revision-review--handoff-before.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--template-format-audit--account-template.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--whole-deck-append-template-dedup--template_alpha.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "REPO/tests/corpus/paper-evals/pptx--whole-deck-append-template-dedup--template_beta.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/perf/charts60.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/perf/media40.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/perf/mixed120.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/perf/text300.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/autofit_scale.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/autofit_spacing.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/chart_one.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/delete_chart.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/group.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/img_rid.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/img_slides.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/linked.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/notes_absent.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/notes_no_master.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/placeholder.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/replace_notes.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/sections.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/shared_chart.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/shared_wb.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/split.pptx": {
+      "failures": [],
+      "ok": true
+    },
+    "WORK/traps/src/table.pptx": {
+      "failures": [],
+      "ok": true
+    }
+  },
+  "rows": [
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "split.pptx",
+      "new_fail": [],
+      "output": "split_runs.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "split.pptx",
+      "new_fail": [],
+      "output": "split_runs.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group.pptx",
+      "new_fail": [],
+      "output": "group_text.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group.pptx",
+      "new_fail": [],
+      "output": "group_text.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "img_slides.pptx",
+      "new_fail": [],
+      "output": "shared_image_slides.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "img_slides.pptx",
+      "new_fail": [],
+      "output": "shared_image_slides.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "img_rid.pptx",
+      "new_fail": [],
+      "output": "shared_image_rid.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "img_rid.pptx",
+      "new_fail": [],
+      "output": "shared_image_rid.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "shared_chart.pptx",
+      "new_fail": [],
+      "output": "shared_chart.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "shared_wb.pptx",
+      "new_fail": [],
+      "output": "shared_workbook.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group.pptx",
+      "new_fail": [],
+      "output": "group_move.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group.pptx",
+      "new_fail": [],
+      "output": "group_move.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group.pptx",
+      "new_fail": [],
+      "output": "group_delete_member.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "placeholder.pptx",
+      "new_fail": [],
+      "output": "placeholder_move.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "placeholder.pptx",
+      "new_fail": [],
+      "output": "placeholder_move.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "autofit_scale.pptx",
+      "new_fail": [],
+      "output": "autofit_freeze_scale.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "autofit_scale.pptx",
+      "new_fail": [],
+      "output": "autofit_freeze_scale.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "autofit_spacing.pptx",
+      "new_fail": [],
+      "output": "autofit_freeze_spacing.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "autofit_scale.pptx",
+      "new_fail": [],
+      "output": "autofit_replace.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "autofit_scale.pptx",
+      "new_fail": [],
+      "output": "autofit_replace.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "notes_absent.pptx",
+      "new_fail": [],
+      "output": "notes_absent.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "notes_no_master.pptx",
+      "new_fail": [],
+      "output": "notes_no_master.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "replace_notes.pptx",
+      "new_fail": [],
+      "output": "replace_with_notes.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "replace_notes.pptx",
+      "new_fail": [],
+      "output": "replace_with_notes.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "sections.pptx",
+      "new_fail": [],
+      "output": "delete_sections.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "sections.pptx",
+      "new_fail": [],
+      "output": "delete_sections.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "linked.pptx",
+      "new_fail": [],
+      "output": "delete_linked.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "delete_chart.pptx",
+      "new_fail": [],
+      "output": "delete_with_chart.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "delete_chart.pptx",
+      "new_fail": [],
+      "output": "delete_with_chart.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "chart_one.pptx",
+      "new_fail": [],
+      "output": "clone_chart.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "chart_one.pptx",
+      "new_fail": [],
+      "output": "clone_chart.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "chart_one.pptx",
+      "new_fail": [],
+      "output": "copy_chart_shape.paper.pptx",
+      "set": "traps",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "chart_one.pptx",
+      "new_fail": [],
+      "output": "copy_chart_shape.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "table.pptx",
+      "new_fail": [],
+      "output": "table_row_in_merge.lumeo.pptx",
+      "set": "traps",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "appearance-preserving-slide-handoff--leadership-review.pptx",
+      "new_fail": [],
+      "output": "appearance-preserving-slide-handoff--leadership-review.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "appearance-preserving-slide-handoff--leadership-review.pptx",
+      "new_fail": [],
+      "output": "appearance-preserving-slide-handoff--leadership-review.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "appearance-preserving-slide-handoff--leadership-review.pptx",
+      "new_fail": [],
+      "output": "appearance-preserving-slide-handoff--leadership-review.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "appearance-preserving-slide-handoff--leadership-review.pptx",
+      "new_fail": [],
+      "output": "appearance-preserving-slide-handoff--leadership-review.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_destination.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_destination.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_destination.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_destination.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_destination.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_destination.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_destination.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_destination.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_source.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_source.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_source.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_source.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_source.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_source.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "cross-deck-slide-import--eval_fixture_pair_source.pptx",
+      "new_fail": [],
+      "output": "cross-deck-slide-import--eval_fixture_pair_source.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx",
+      "new_fail": [],
+      "output": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx",
+      "new_fail": [],
+      "output": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx",
+      "new_fail": [],
+      "output": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx",
+      "new_fail": [],
+      "output": "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group-aware-shape-targeting--eval_fixture_01_perception.pptx",
+      "new_fail": [],
+      "output": "group-aware-shape-targeting--eval_fixture_01_perception.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group-aware-shape-targeting--eval_fixture_01_perception.pptx",
+      "new_fail": [],
+      "output": "group-aware-shape-targeting--eval_fixture_01_perception.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "group-aware-shape-targeting--eval_fixture_01_perception.pptx",
+      "new_fail": [],
+      "output": "group-aware-shape-targeting--eval_fixture_01_perception.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "isolate-shared-image-replacement--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "isolate-shared-image-replacement--eval_fixture_03_objects.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "isolate-shared-image-replacement--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "isolate-shared-image-replacement--eval_fixture_03_objects.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "isolate-shared-image-replacement--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "isolate-shared-image-replacement--eval_fixture_03_objects.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "isolate-shared-image-replacement--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "isolate-shared-image-replacement--eval_fixture_03_objects.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--appearance-preserving-slide-handoff--partner-launch.pptx",
+      "new_fail": [],
+      "output": "pptx--appearance-preserving-slide-handoff--partner-launch.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--appearance-preserving-slide-handoff--partner-launch.pptx",
+      "new_fail": [],
+      "output": "pptx--appearance-preserving-slide-handoff--partner-launch.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--appearance-preserving-slide-handoff--partner-launch.pptx",
+      "new_fail": [],
+      "output": "pptx--appearance-preserving-slide-handoff--partner-launch.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--appearance-preserving-slide-handoff--partner-launch.pptx",
+      "new_fail": [],
+      "output": "pptx--appearance-preserving-slide-handoff--partner-launch.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx",
+      "new_fail": [],
+      "output": "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx",
+      "new_fail": [],
+      "output": "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx",
+      "new_fail": [],
+      "output": "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--merge-safe-table-expansion--eval_fixture_03_objects.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx",
+      "new_fail": [],
+      "output": "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-after.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-after.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-after.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-after.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-before.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-before.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-before.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--brand-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--brand-before.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-after.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-after.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-after.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-after.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-after.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-before.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-before.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-before.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--revision-review--handoff-before.pptx",
+      "new_fail": [],
+      "output": "pptx--revision-review--handoff-before.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx",
+      "new_fail": [],
+      "output": "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--template-format-audit--account-template.pptx",
+      "new_fail": [],
+      "output": "pptx--template-format-audit--account-template.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--template-format-audit--account-template.pptx",
+      "new_fail": [],
+      "output": "pptx--template-format-audit--account-template.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--template-format-audit--account-template.pptx",
+      "new_fail": [],
+      "output": "pptx--template-format-audit--account-template.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--template-format-audit--account-template.pptx",
+      "new_fail": [],
+      "output": "pptx--template-format-audit--account-template.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_alpha.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_alpha.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_alpha.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_alpha.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_alpha.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_alpha.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_alpha.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_alpha.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_beta.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_beta.delete_last.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_beta.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_beta.delete_last.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_beta.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_beta.one_word.lumeo.pptx",
+      "set": "preserve",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "pptx--whole-deck-append-template-dedup--template_beta.pptx",
+      "new_fail": [],
+      "output": "pptx--whole-deck-append-template-dedup--template_beta.one_word.paper.pptx",
+      "set": "preserve",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.chart_data.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.chart_data.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.delete_slide.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.delete_slide.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.duplicate.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.duplicate.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.replace_one.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "charts60.pptx",
+      "new_fail": [],
+      "output": "charts60.replace_one.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "media40.pptx",
+      "new_fail": [],
+      "output": "media40.delete_slide.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "media40.pptx",
+      "new_fail": [],
+      "output": "media40.delete_slide.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "media40.pptx",
+      "new_fail": [],
+      "output": "media40.duplicate.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "media40.pptx",
+      "new_fail": [],
+      "output": "media40.duplicate.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "media40.pptx",
+      "new_fail": [],
+      "output": "media40.replace_one.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "media40.pptx",
+      "new_fail": [],
+      "output": "media40.replace_one.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.chart_data.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.chart_data.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.delete_slide.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.delete_slide.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.duplicate.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.duplicate.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.replace_image.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.replace_image.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.replace_one.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.replace_one.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.table_row.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "mixed120.pptx",
+      "new_fail": [],
+      "output": "mixed120.table_row.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.delete_slide.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.delete_slide.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.duplicate.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.duplicate.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.replace_all.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.replace_all.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.replace_one.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.replace_one.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.set_notes.lumeo.pptx",
+      "set": "perf",
+      "side": "lumeo",
+      "valid": true
+    },
+    {
+      "cross_open": true,
+      "cross_open_detail": null,
+      "failures": [],
+      "good": true,
+      "input": "text300.pptx",
+      "new_fail": [],
+      "output": "text300.set_notes.paper.pptx",
+      "set": "perf",
+      "side": "paper",
+      "valid": true
+    }
+  ],
+  "summary": {
+    "perf": {
+      "lumeo": {
+        "cross_open_fail": 0,
+        "good": 18,
+        "new_fail": 0,
+        "outputs": 18,
+        "valid": 18
+      },
+      "paper": {
+        "cross_open_fail": 0,
+        "good": 18,
+        "new_fail": 0,
+        "outputs": 18,
+        "valid": 18
+      }
+    },
+    "preserve": {
+      "lumeo": {
+        "cross_open_fail": 0,
+        "good": 40,
+        "new_fail": 0,
+        "outputs": 40,
+        "valid": 40
+      },
+      "paper": {
+        "cross_open_fail": 0,
+        "good": 38,
+        "new_fail": 0,
+        "outputs": 38,
+        "valid": 38
+      }
+    },
+    "traps": {
+      "lumeo": {
+        "cross_open_fail": 0,
+        "good": 21,
+        "new_fail": 0,
+        "outputs": 21,
+        "valid": 21
+      },
+      "paper": {
+        "cross_open_fail": 0,
+        "good": 13,
+        "new_fail": 0,
+        "outputs": 13,
+        "valid": 13
+      }
+    }
+  }
+}

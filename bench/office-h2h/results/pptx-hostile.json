@@ -1,0 +1,1403 @@
+{
+  "base_checks": {
+    "generated": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "paper": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    }
+  },
+  "bases": {
+    "wrapped_gen": {
+      "file": "generated",
+      "word": "fifty"
+    },
+    "wrapped_paper": {
+      "file": "appearance-preserving-slide-handoff--leadership-review.pptx",
+      "word": "Northstar"
+    }
+  },
+  "broken": {
+    "bomb_referenced_image_200MB": {
+      "input_bytes": 219126,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11616256,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (203854 -> 209715208 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11616256,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (203854 -> 209715208 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 1355759616,
+        "verdict": "accepted",
+        "wall_s": 1.62
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 514932736,
+        "saved": true,
+        "saved_part_count": 29,
+        "seconds": 0.566,
+        "verdict": "accepted",
+        "wall_s": 0.6
+      }
+    },
+    "dangling_slide_target": {
+      "input_bytes": 15368,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "would_break_references",
+        "peak_rss_bytes": 13402112,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "verification failed (package.relationships), so nothing was saved; fix the failing checks or undo the commit"
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 12353536,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41664512,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "UnsupportedStructureError: relationship rId101 from /ppt/presentation.xml targets missing part /ppt/slides/slide9.xml; the package is incomplete. Recover the missing part, or re-save the deck from PowerPoint"
+      },
+      "paper_open": {
+        "error": "UnsupportedStructureError: relationship rId101 from /ppt/presentation.xml targets missing part /ppt/slides/slide9.xml; the package is incomplete. Recover the missing part, or re-save the deck from PowerPoint",
+        "opened": false,
+        "peak_rss_bytes": 41156608,
+        "saved": false,
+        "seconds": 0.057,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "duplicate_rel_id": {
+      "input_bytes": 15369,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [
+          "VerificationError: duplicate/empty relationship IDs in ppt/slides/_rels/slide1.xml.rels"
+        ],
+        "output_passes_paper_checks": false,
+        "peak_rss_bytes": 13352960,
+        "verdict": "accepted",
+        "wall_s": 0.01,
+        "warnings": [
+          "pptx.relationship_ids: relationship ids used in the XML but not defined, or defined twice (present before the edit): ppt/slides/slide1.xml defines relationship rId2 2 times in its .rels; the file is malformed and which target rId2 means is undefined"
+        ]
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 12500992,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41598976,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "UnsupportedStructureError: relationship part for /ppt/slides/slide1.xml contains duplicate ids: rId2; they name the same target, so one declaration is redundant. Remove the extra declaration from that .rels part, or re-save the deck from PowerPoint"
+      },
+      "paper_open": {
+        "error": "UnsupportedStructureError: relationship part for /ppt/slides/slide1.xml contains duplicate ids: rId2; they name the same target, so one declaration is redundant. Remove the extra declaration from that .rels part, or re-save the deck from PowerPoint",
+        "opened": false,
+        "peak_rss_bytes": 41254912,
+        "saved": false,
+        "seconds": 0.066,
+        "verdict": "refused",
+        "wall_s": 0.1
+      }
+    },
+    "duplicate_slide_id": {
+      "input_bytes": 15365,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [
+          "VerificationError: presentation slide IDs are invalid or duplicated"
+        ],
+        "output_passes_paper_checks": false,
+        "peak_rss_bytes": 13385728,
+        "verdict": "accepted",
+        "wall_s": 0.01,
+        "warnings": [
+          "pptx.slide_ids: slide list problems (present before the edit): slide id 256 is used twice"
+        ]
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 12517376,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [
+          "VerificationError: presentation slide IDs are invalid or duplicated"
+        ],
+        "output_passes_paper_checks": false,
+        "peak_rss_bytes": 44826624,
+        "verdict": "accepted",
+        "wall_s": 0.12
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [
+          "VerificationError: presentation slide IDs are invalid or duplicated"
+        ],
+        "output_passes_paper_checks": false,
+        "peak_rss_bytes": 41680896,
+        "saved": true,
+        "saved_part_count": 29,
+        "seconds": 0.061,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      }
+    },
+    "missing_content_type": {
+      "input_bytes": 15361,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 13385728,
+        "verdict": "accepted",
+        "wall_s": 0.01,
+        "warnings": [
+          "pptx.part_types: parts whose content type is not the one PowerPoint reads them by (present before the edit): ppt/slides/slide1.xml is a slide part but its content type is application/xml (PowerPoint expects application/vnd.openxmlformats-officedocument.presentationml.slide+xml)"
+        ]
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 12517376,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 42811392,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "AttributeError: 'Part' object has no attribute 'slide'"
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 41517056,
+        "saved": true,
+        "saved_part_count": 29,
+        "seconds": 0.058,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      }
+    },
+    "missing_image_part": {
+      "input_bytes": 15156,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "would_break_references",
+        "peak_rss_bytes": 13336576,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "verification failed (package.relationships), so nothing was saved; fix the failing checks or undo the commit"
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 12419072,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41664512,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "UnsupportedStructureError: relationship rId2 from /ppt/slides/slide1.xml targets missing part /ppt/media/image1.png; the package is incomplete. Recover the missing part, or re-save the deck from PowerPoint"
+      },
+      "paper_open": {
+        "error": "UnsupportedStructureError: relationship rId2 from /ppt/slides/slide1.xml targets missing part /ppt/media/image1.png; the package is incomplete. Recover the missing part, or re-save the deck from PowerPoint",
+        "opened": false,
+        "peak_rss_bytes": 41107456,
+        "saved": false,
+        "seconds": 0.056,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "missing_slide_rels": {
+      "input_bytes": 14998,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [
+          "VerificationError: package contains unreachable parts: ['ppt/media/image1.png', 'ppt/notesSlides/notesSlide1.xml']"
+        ],
+        "output_passes_paper_checks": false,
+        "peak_rss_bytes": 13385728,
+        "verdict": "accepted",
+        "wall_s": 0.02,
+        "warnings": [
+          "pptx.reachable: parts nothing points at (PowerPoint drops or repairs them) (present before the edit): ppt/notesSlides/notesSlide1.xml is not reached by any relationship; ppt/media/image1.png is not reached by any relationship",
+          "pptx.relationship_ids: relationship ids used in the XML but not defined, or defined twice (present before the edit): ppt/slides/slide1.xml uses relationship rId2, which it does not define"
+        ]
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 12451840,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 42827776,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout' in collection\""
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 41582592,
+        "saved": true,
+        "saved_part_count": 25,
+        "seconds": 0.057,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      }
+    }
+  },
+  "corpus": {
+    "duplicate_part_name": {
+      "input_bytes": 692,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'xl/Sheet.xml' and 'xl/sheet.xml' collide (OOXML part names are case-insensitive)"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'xl/Sheet.xml' and 'xl/sheet.xml' collide (OOXML part names are case-insensitive)"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41107456,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP contains case-ambiguous member name 'xl/sheet.xml'"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP contains case-ambiguous member name 'xl/sheet.xml'",
+        "opened": false,
+        "peak_rss_bytes": 40435712,
+        "saved": false,
+        "seconds": 0.056,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "duplicate_part_name_exact": {
+      "input_bytes": 692,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'xl/sheet.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'xl/sheet.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41123840,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageLimitError: ZIP contains duplicate member name 'xl/sheet.xml'"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP contains duplicate member name 'xl/sheet.xml'",
+        "opened": false,
+        "peak_rss_bytes": 40501248,
+        "saved": false,
+        "seconds": 0.053,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "not_a_zip": {
+      "input_bytes": 83,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11501568,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41189376,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageNotFoundError: Package not found at 'WORK/hostile/corpus/not_a_zip.pptx'"
+      },
+      "paper_open": {
+        "error": "PackageNotFoundError: Package not found at 'WORK/hostile/corpus/not_a_zip.pptx'",
+        "opened": false,
+        "peak_rss_bytes": 40353792,
+        "saved": false,
+        "seconds": 0.059,
+        "verdict": "refused",
+        "wall_s": 0.09
+      }
+    },
+    "suspicious_compression_ratio": {
+      "input_bytes": 306339,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11649024,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11599872,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 751255552,
+        "verdict": "refused",
+        "wall_s": 0.28,
+        "why": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\""
+      },
+      "paper_open": {
+        "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+        "opened": false,
+        "peak_rss_bytes": 750813184,
+        "saved": false,
+        "seconds": 0.251,
+        "verdict": "refused",
+        "wall_s": 0.3
+      }
+    },
+    "trailing_or_leading_bytes": {
+      "input_bytes": 487,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 11599872,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 11583488,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 40960000,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the package",
+        "opened": false,
+        "peak_rss_bytes": 40534016,
+        "saved": false,
+        "seconds": 0.062,
+        "verdict": "refused",
+        "wall_s": 0.09
+      }
+    },
+    "unsafe_part_name": {
+      "input_bytes": 584,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11583488,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11599872,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41025536,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment",
+        "opened": false,
+        "peak_rss_bytes": 40550400,
+        "saved": false,
+        "seconds": 0.059,
+        "verdict": "refused",
+        "wall_s": 0.09
+      }
+    },
+    "unsafe_part_name_absolute": {
+      "input_bytes": 588,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41107456,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical",
+        "opened": false,
+        "peak_rss_bytes": 40386560,
+        "saved": false,
+        "seconds": 0.053,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "valid_minimal": {
+      "input_bytes": 480,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "missing_part",
+        "peak_rss_bytes": 11616256,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the package has no main document relationship"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "missing_part",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the package has no main document relationship"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41500672,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\""
+      },
+      "paper_open": {
+        "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+        "opened": false,
+        "peak_rss_bytes": 40828928,
+        "saved": false,
+        "seconds": 0.055,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    }
+  },
+  "wrapped_gen": {
+    "absolute_part_name": {
+      "input_bytes": 15475,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11616256,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41058304,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical",
+        "opened": false,
+        "peak_rss_bytes": 40599552,
+        "saved": false,
+        "seconds": 0.053,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "bomb_inside_main_part_300MB": {
+      "input_bytes": 321216,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11681792,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1026:1 (306489 -> 314574449 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11681792,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1026:1 (306489 -> 314574449 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 761659392,
+        "verdict": "refused",
+        "wall_s": 0.52,
+        "why": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003944 (<string>, line 2)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003944 (<string>, line 2)",
+        "opened": false,
+        "peak_rss_bytes": 760987648,
+        "saved": false,
+        "seconds": 0.49,
+        "verdict": "refused",
+        "wall_s": 0.53
+      }
+    },
+    "bomb_unreferenced_part_300MB": {
+      "input_bytes": 321242,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11632640,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11583488,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 1067876352,
+        "verdict": "accepted",
+        "wall_s": 0.37
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 751632384,
+        "saved": true,
+        "saved_part_count": 29,
+        "seconds": 0.225,
+        "verdict": "accepted",
+        "wall_s": 0.27
+      }
+    },
+    "case_colliding_parts": {
+      "input_bytes": 15491,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11599872,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'ppt/slides/slide1.xml' and 'PPT/SLIDES/SLIDE1.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'ppt/slides/slide1.xml' and 'PPT/SLIDES/SLIDE1.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41140224,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP contains case-ambiguous member name 'PPT/SLIDES/SLIDE1.XML'"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP contains case-ambiguous member name 'PPT/SLIDES/SLIDE1.XML'",
+        "opened": false,
+        "peak_rss_bytes": 40468480,
+        "saved": false,
+        "seconds": 0.052,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "control_valid": {
+      "input_bytes": 17521,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 13451264,
+        "verdict": "accepted",
+        "wall_s": 0.01,
+        "warnings": null
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 12566528,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 44793856,
+        "verdict": "accepted",
+        "wall_s": 0.11
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 41795584,
+        "saved": true,
+        "saved_part_count": 29,
+        "seconds": 0.059,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      }
+    },
+    "exact_duplicate_part": {
+      "input_bytes": 16125,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11583488,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'ppt/slides/slide1.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'ppt/slides/slide1.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41107456,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP contains duplicate member name 'ppt/slides/slide1.xml'"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP contains duplicate member name 'ppt/slides/slide1.xml'",
+        "opened": false,
+        "peak_rss_bytes": 40599552,
+        "saved": false,
+        "seconds": 0.055,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "leading_bytes": {
+      "input_bytes": 15431,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11517952,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41074688,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP central-directory offset and size do not identify one unambiguous region"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP central-directory offset and size do not identify one unambiguous region",
+        "opened": false,
+        "peak_rss_bytes": 40501248,
+        "saved": false,
+        "seconds": 0.051,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "ole_not_a_zip": {
+      "input_bytes": 512,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11501568,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11583488,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41074688,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_gen/ole_not_a_zip.pptx'"
+      },
+      "paper_open": {
+        "error": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_gen/ole_not_a_zip.pptx'",
+        "opened": false,
+        "peak_rss_bytes": 40386560,
+        "saved": false,
+        "seconds": 0.056,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "path_traversal_part": {
+      "input_bytes": 15471,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11632640,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41091072,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment",
+        "opened": false,
+        "peak_rss_bytes": 40615936,
+        "saved": false,
+        "seconds": 0.056,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "trailing_bytes": {
+      "input_bytes": 15423,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41107456,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the package",
+        "opened": false,
+        "peak_rss_bytes": 40517632,
+        "saved": false,
+        "seconds": 0.051,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    }
+  },
+  "wrapped_paper": {
+    "absolute_part_name": {
+      "input_bytes": 40537,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11599872,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41107456,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical",
+        "opened": false,
+        "peak_rss_bytes": 40615936,
+        "saved": false,
+        "seconds": 0.055,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "bomb_inside_main_part_300MB": {
+      "input_bytes": 346270,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11649024,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1026:1 (306406 -> 314574126 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11632640,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1026:1 (306406 -> 314574126 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 762396672,
+        "verdict": "refused",
+        "wall_s": 0.52,
+        "why": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003945 (<string>, line 2)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003945 (<string>, line 2)",
+        "opened": false,
+        "peak_rss_bytes": 761905152,
+        "saved": false,
+        "seconds": 0.488,
+        "verdict": "refused",
+        "wall_s": 0.52
+      }
+    },
+    "bomb_unreferenced_part_300MB": {
+      "input_bytes": 346304,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11632640,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11649024,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 1071448064,
+        "verdict": "accepted",
+        "wall_s": 0.37
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 752287744,
+        "saved": true,
+        "saved_part_count": 48,
+        "seconds": 0.227,
+        "verdict": "accepted",
+        "wall_s": 0.26
+      }
+    },
+    "case_colliding_parts": {
+      "input_bytes": 40553,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11550720,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'ppt/slides/slide1.xml' and 'PPT/SLIDES/SLIDE1.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11616256,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'ppt/slides/slide1.xml' and 'PPT/SLIDES/SLIDE1.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41123840,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "PackageLimitError: ZIP contains case-ambiguous member name 'PPT/SLIDES/SLIDE1.XML'"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP contains case-ambiguous member name 'PPT/SLIDES/SLIDE1.XML'",
+        "opened": false,
+        "peak_rss_bytes": 40665088,
+        "saved": false,
+        "seconds": 0.057,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "control_valid": {
+      "input_bytes": 40429,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 14794752,
+        "verdict": "accepted",
+        "wall_s": 0.01,
+        "warnings": null
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 13205504,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 48250880,
+        "verdict": "accepted",
+        "wall_s": 0.12
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [],
+        "output_passes_paper_checks": true,
+        "peak_rss_bytes": 42647552,
+        "saved": true,
+        "saved_part_count": 48,
+        "seconds": 0.06,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      }
+    },
+    "exact_duplicate_part": {
+      "input_bytes": 41112,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11517952,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'ppt/slides/slide1.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11616256,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'ppt/slides/slide1.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41140224,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageLimitError: ZIP contains duplicate member name 'ppt/slides/slide1.xml'"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP contains duplicate member name 'ppt/slides/slide1.xml'",
+        "opened": false,
+        "peak_rss_bytes": 40665088,
+        "saved": false,
+        "seconds": 0.056,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "leading_bytes": {
+      "input_bytes": 40493,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11583488,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11583488,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41140224,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageLimitError: ZIP central-directory offset and size do not identify one unambiguous region"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP central-directory offset and size do not identify one unambiguous region",
+        "opened": false,
+        "peak_rss_bytes": 40534016,
+        "saved": false,
+        "seconds": 0.063,
+        "verdict": "refused",
+        "wall_s": 0.09
+      }
+    },
+    "ole_not_a_zip": {
+      "input_bytes": 512,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11534336,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 11567104,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41025536,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_paper/ole_not_a_zip.pptx'"
+      },
+      "paper_open": {
+        "error": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_paper/ole_not_a_zip.pptx'",
+        "opened": false,
+        "peak_rss_bytes": 40566784,
+        "saved": false,
+        "seconds": 0.057,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "path_traversal_part": {
+      "input_bytes": 40533,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11567104,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11567104,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41140224,
+        "verdict": "refused",
+        "wall_s": 0.09,
+        "why": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment",
+        "opened": false,
+        "peak_rss_bytes": 40665088,
+        "saved": false,
+        "seconds": 0.054,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "trailing_bytes": {
+      "input_bytes": 40485,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 11567104,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 11501568,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41091072,
+        "verdict": "refused",
+        "wall_s": 0.1,
+        "why": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the"
+      },
+      "paper_open": {
+        "error": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the package",
+        "opened": false,
+        "peak_rss_bytes": 40566784,
+        "saved": false,
+        "seconds": 0.065,
+        "verdict": "refused",
+        "wall_s": 0.1
+      }
+    }
+  },
+  "xml": {
+    "deep_nesting": {
+      "input_bytes": 73126,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 17891328,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: elements nested deeper than 512"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 16990208,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: elements nested deeper than 512"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 46874624,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "XMLSyntaxError: Excessive depth in document: 256, use XML_PARSE_HUGE option, line 2, column 26917 (<string>, line 2)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Excessive depth in document: 256, use XML_PARSE_HUGE option, line 2, column 26917 (<string>, line 2)",
+        "opened": false,
+        "peak_rss_bytes": 46415872,
+        "saved": false,
+        "seconds": 0.054,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "dtd_entity_expansion": {
+      "input_bytes": 15487,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 12910592,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: DTD or entity declaration at byte 55: not allowed in Office parts"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 11960320,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: DTD or entity declaration at byte 55: not allowed in Office parts"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 41877504,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "XMLSyntaxError: Maximum entity amplification factor exceeded, see xmlCtxtSetMaxAmplification., line 1, column 7 (<string>, line 1)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Maximum entity amplification factor exceeded, see xmlCtxtSetMaxAmplification., line 1, column 7 (<string>, line 1)",
+        "opened": false,
+        "peak_rss_bytes": 41320448,
+        "saved": false,
+        "seconds": 0.055,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "external_entity": {
+      "input_bytes": 15422,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 12894208,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: DTD or entity declaration at byte 55: not allowed in Office parts"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 11960320,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: DTD or entity declaration at byte 55: not allowed in Office parts"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 44269568,
+        "verdict": "refused",
+        "wall_s": 0.1,
+        "why": "UnsupportedStructureError: transaction candidate is not a reopenable PowerPoint presentation (Entity 'ext' not defined, line 2, column 1086 (<string>, line 2))"
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "output_check_failures": [
+          "VerificationError: invalid XML in ppt/slides/slide1.xml: undefined entity: line 2, column 1078"
+        ],
+        "output_passes_paper_checks": false,
+        "peak_rss_bytes": 41746432,
+        "saved": true,
+        "saved_part_count": 29,
+        "seconds": 0.06,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      }
+    }
+  }
+}

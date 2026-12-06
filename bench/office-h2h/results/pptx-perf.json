@@ -1,0 +1,935 @@
+{
+  "decks": {
+    "charts60": {
+      "bytes": 258689,
+      "ops": {
+        "chart_data": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 20.4,
+            "median_wall_s": 0.04,
+            "parts_changed": 2,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 20.2,
+            "median_wall_s": 0.03,
+            "parts_changed": 2,
+            "status": "ok",
+            "walls": [
+              0.03,
+              0.03,
+              0.03,
+              0.03,
+              0.03
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 67.4,
+            "median_wall_s": 0.4,
+            "parts_changed": 3,
+            "phases_last_run": {
+              "edit": 0.13,
+              "import": 0.061,
+              "open": 0.012,
+              "save": 0.166
+            },
+            "status": "ok",
+            "walls": [
+              0.4,
+              0.4,
+              0.4,
+              0.4,
+              0.4
+            ]
+          }
+        },
+        "delete_slide": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 20.0,
+            "median_wall_s": 0.04,
+            "parts_changed": 8,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 19.8,
+            "median_wall_s": 0.03,
+            "parts_changed": 8,
+            "status": "ok",
+            "walls": [
+              0.03,
+              0.03,
+              0.03,
+              0.03,
+              0.03
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 64.8,
+            "median_wall_s": 0.4,
+            "parts_changed": 8,
+            "phases_last_run": {
+              "edit": 0.118,
+              "import": 0.062,
+              "open": 0.013,
+              "save": 0.178
+            },
+            "status": "ok",
+            "walls": [
+              0.4,
+              0.39,
+              0.39,
+              0.4,
+              0.4
+            ]
+          }
+        },
+        "duplicate": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 20.2,
+            "median_wall_s": 0.05,
+            "parts_changed": 8,
+            "status": "ok",
+            "walls": [
+              0.05,
+              0.05,
+              0.04,
+              0.05,
+              0.05
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 20.1,
+            "median_wall_s": 0.04,
+            "parts_changed": 8,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 65.6,
+            "median_wall_s": 0.41,
+            "parts_changed": 8,
+            "phases_last_run": {
+              "edit": 0.125,
+              "import": 0.062,
+              "open": 0.014,
+              "save": 0.172
+            },
+            "status": "ok",
+            "walls": [
+              0.41,
+              0.41,
+              0.41,
+              0.4,
+              0.4
+            ]
+          }
+        },
+        "replace_one": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 20.2,
+            "median_wall_s": 0.05,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.05,
+              0.06,
+              0.05,
+              0.05,
+              0.04
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 20.0,
+            "median_wall_s": 0.03,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.03,
+              0.03,
+              0.03,
+              0.03,
+              0.03
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 65.9,
+            "median_wall_s": 0.51,
+            "parts_changed": 2,
+            "phases_last_run": {
+              "edit": 0.174,
+              "import": 0.069,
+              "open": 0.014,
+              "save": 0.216
+            },
+            "status": "ok",
+            "walls": [
+              0.46,
+              0.55,
+              0.51,
+              0.47,
+              0.51
+            ]
+          }
+        }
+      }
+    },
+    "media40": {
+      "bytes": 31562994,
+      "ops": {
+        "delete_slide": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 133.7,
+            "median_wall_s": 0.1,
+            "parts_changed": 6,
+            "status": "ok",
+            "walls": [
+              0.1,
+              0.09,
+              0.1,
+              0.1,
+              0.1
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 133.5,
+            "median_wall_s": 0.08,
+            "parts_changed": 6,
+            "status": "ok",
+            "walls": [
+              0.08,
+              0.08,
+              0.08,
+              0.08,
+              0.07
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 278.5,
+            "median_wall_s": 1.75,
+            "parts_changed": 6,
+            "phases_last_run": {
+              "edit": 0.545,
+              "import": 0.058,
+              "open": 0.013,
+              "save": 1.031
+            },
+            "status": "ok",
+            "walls": [
+              1.75,
+              1.86,
+              1.75,
+              1.67,
+              1.68
+            ]
+          }
+        },
+        "duplicate": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 135.3,
+            "median_wall_s": 0.1,
+            "parts_changed": 5,
+            "status": "ok",
+            "walls": [
+              0.1,
+              0.1,
+              0.1,
+              0.11,
+              0.12
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 135.2,
+            "median_wall_s": 0.11,
+            "parts_changed": 5,
+            "status": "ok",
+            "walls": [
+              0.12,
+              0.1,
+              0.11,
+              0.11,
+              0.11
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 283.5,
+            "median_wall_s": 1.92,
+            "parts_changed": 5,
+            "phases_last_run": {
+              "edit": 0.586,
+              "import": 0.077,
+              "open": 0.015,
+              "save": 1.115
+            },
+            "status": "ok",
+            "walls": [
+              1.89,
+              1.92,
+              2.09,
+              2.07,
+              1.83
+            ]
+          }
+        },
+        "replace_one": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 135.2,
+            "median_wall_s": 0.1,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.12,
+              0.1,
+              0.1,
+              0.1,
+              0.1
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 135.1,
+            "median_wall_s": 0.08,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.08,
+              0.08,
+              0.08,
+              0.08,
+              0.08
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 284.7,
+            "median_wall_s": 2.35,
+            "parts_changed": 2,
+            "phases_last_run": {
+              "edit": 0.827,
+              "import": 0.115,
+              "open": 0.024,
+              "save": 1.438
+            },
+            "status": "ok",
+            "walls": [
+              1.98,
+              2.35,
+              2.35,
+              2.18,
+              2.45
+            ]
+          }
+        }
+      }
+    },
+    "mixed120": {
+      "bytes": 256115,
+      "ops": {
+        "chart_data": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 23.2,
+            "median_wall_s": 0.05,
+            "parts_changed": 2,
+            "status": "ok",
+            "walls": [
+              0.05,
+              0.05,
+              0.05,
+              0.05,
+              0.04
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 23.0,
+            "median_wall_s": 0.04,
+            "parts_changed": 2,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 79.2,
+            "median_wall_s": 0.82,
+            "parts_changed": 3,
+            "phases_last_run": {
+              "edit": 0.272,
+              "import": 0.113,
+              "open": 0.023,
+              "save": 0.312
+            },
+            "status": "ok",
+            "walls": [
+              0.75,
+              0.82,
+              0.83,
+              0.87,
+              0.77
+            ]
+          }
+        },
+        "delete_slide": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.7,
+            "median_wall_s": 0.04,
+            "parts_changed": 5,
+            "status": "ok",
+            "walls": [
+              0.05,
+              0.05,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.5,
+            "median_wall_s": 0.04,
+            "parts_changed": 5,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.03,
+              0.04
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 76.3,
+            "median_wall_s": 0.53,
+            "parts_changed": 5,
+            "phases_last_run": {
+              "edit": 0.178,
+              "import": 0.066,
+              "open": 0.017,
+              "save": 0.236
+            },
+            "status": "ok",
+            "walls": [
+              0.54,
+              0.54,
+              0.53,
+              0.53,
+              0.53
+            ]
+          }
+        },
+        "duplicate": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 23.1,
+            "median_wall_s": 0.06,
+            "parts_changed": 5,
+            "status": "ok",
+            "walls": [
+              0.07,
+              0.07,
+              0.06,
+              0.06,
+              0.06
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.9,
+            "median_wall_s": 0.04,
+            "parts_changed": 5,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 77.7,
+            "median_wall_s": 0.66,
+            "parts_changed": 5,
+            "phases_last_run": {
+              "edit": 0.271,
+              "import": 0.105,
+              "open": 0.021,
+              "save": 0.402
+            },
+            "status": "ok",
+            "walls": [
+              0.53,
+              0.6,
+              0.66,
+              0.79,
+              0.87
+            ]
+          }
+        },
+        "replace_image": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 23.1,
+            "median_wall_s": 0.05,
+            "parts_changed": 3,
+            "status": "ok",
+            "walls": [
+              0.05,
+              0.05,
+              0.04,
+              0.05,
+              0.06
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.9,
+            "median_wall_s": 0.04,
+            "parts_changed": 3,
+            "status": "ok",
+            "walls": [
+              0.05,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 78.8,
+            "median_wall_s": 0.59,
+            "parts_changed": 5,
+            "phases_last_run": {
+              "edit": 0.194,
+              "import": 0.067,
+              "open": 0.017,
+              "save": 0.278
+            },
+            "status": "ok",
+            "walls": [
+              0.58,
+              0.58,
+              0.69,
+              0.59,
+              0.59
+            ]
+          }
+        },
+        "replace_one": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.6,
+            "median_wall_s": 0.04,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.05,
+              0.04,
+              0.04
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.5,
+            "median_wall_s": 0.04,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.03,
+              0.03
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 77.7,
+            "median_wall_s": 0.63,
+            "parts_changed": 2,
+            "phases_last_run": {
+              "edit": 0.263,
+              "import": 0.059,
+              "open": 0.016,
+              "save": 0.241
+            },
+            "status": "ok",
+            "walls": [
+              0.74,
+              0.67,
+              0.63,
+              0.62,
+              0.61
+            ]
+          }
+        },
+        "table_row": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.6,
+            "median_wall_s": 0.04,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 22.4,
+            "median_wall_s": 0.04,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.04,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 76.7,
+            "median_wall_s": 0.76,
+            "parts_changed": 2,
+            "phases_last_run": {
+              "edit": 0.172,
+              "import": 0.063,
+              "open": 0.016,
+              "save": 0.248
+            },
+            "status": "ok",
+            "walls": [
+              0.79,
+              0.76,
+              0.88,
+              0.71,
+              0.53
+            ]
+          }
+        }
+      }
+    },
+    "text300": {
+      "bytes": 768887,
+      "ops": {
+        "delete_slide": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 32.1,
+            "median_wall_s": 0.21,
+            "parts_changed": 7,
+            "status": "ok",
+            "walls": [
+              0.21,
+              0.21,
+              0.21,
+              0.21,
+              0.21
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 31.8,
+            "median_wall_s": 0.18,
+            "parts_changed": 7,
+            "status": "ok",
+            "walls": [
+              0.18,
+              0.18,
+              0.18,
+              0.18,
+              0.18
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 96.5,
+            "median_wall_s": 0.9,
+            "parts_changed": 7,
+            "phases_last_run": {
+              "edit": 0.346,
+              "import": 0.057,
+              "open": 0.043,
+              "save": 0.431
+            },
+            "status": "ok",
+            "walls": [
+              0.9,
+              0.9,
+              0.9,
+              0.92,
+              0.91
+            ]
+          }
+        },
+        "duplicate": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 32.6,
+            "median_wall_s": 0.25,
+            "parts_changed": 7,
+            "status": "ok",
+            "walls": [
+              0.25,
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 32.3,
+            "median_wall_s": 0.23,
+            "parts_changed": 7,
+            "status": "ok",
+            "walls": [
+              0.23,
+              0.23,
+              0.23,
+              0.23,
+              0.23
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 96.9,
+            "median_wall_s": 0.87,
+            "parts_changed": 7,
+            "phases_last_run": {
+              "edit": 0.316,
+              "import": 0.057,
+              "open": 0.042,
+              "save": 0.423
+            },
+            "status": "ok",
+            "walls": [
+              0.88,
+              0.88,
+              0.87,
+              0.86,
+              0.87
+            ]
+          }
+        },
+        "replace_all": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 33.5,
+            "median_wall_s": 0.22,
+            "parts_changed": 71,
+            "status": "ok",
+            "walls": [
+              0.21,
+              0.22,
+              0.22,
+              0.22,
+              0.21
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 33.2,
+            "median_wall_s": 0.19,
+            "parts_changed": 71,
+            "status": "ok",
+            "walls": [
+              0.18,
+              0.19,
+              0.19,
+              0.19,
+              0.18
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 97.8,
+            "median_wall_s": 0.9,
+            "parts_changed": 62,
+            "phases_last_run": {
+              "edit": 0.337,
+              "import": 0.058,
+              "open": 0.043,
+              "save": 0.455
+            },
+            "status": "ok",
+            "walls": [
+              0.89,
+              0.9,
+              0.9,
+              0.91,
+              0.93
+            ]
+          }
+        },
+        "replace_one": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 31.5,
+            "median_wall_s": 0.21,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.21,
+              0.21,
+              0.21,
+              0.21,
+              0.21
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 31.2,
+            "median_wall_s": 0.18,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.18,
+              0.18,
+              0.18,
+              0.18,
+              0.18
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 97.5,
+            "median_wall_s": 1.5,
+            "parts_changed": 2,
+            "phases_last_run": {
+              "edit": 0.95,
+              "import": 0.061,
+              "open": 0.044,
+              "save": 0.425
+            },
+            "status": "ok",
+            "walls": [
+              1.45,
+              1.43,
+              1.5,
+              1.56,
+              1.51
+            ]
+          }
+        },
+        "set_notes": {
+          "lumeo": {
+            "edit_check": true,
+            "median_peak_rss_mb": 31.5,
+            "median_wall_s": 0.22,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.21,
+              0.21,
+              0.22,
+              0.25,
+              0.22
+            ]
+          },
+          "lumeo-nv": {
+            "edit_check": true,
+            "median_peak_rss_mb": 31.2,
+            "median_wall_s": 0.19,
+            "parts_changed": 1,
+            "status": "ok",
+            "walls": [
+              0.18,
+              0.19,
+              0.19,
+              0.19,
+              0.19
+            ]
+          },
+          "paper": {
+            "edit_check": true,
+            "median_peak_rss_mb": 61.5,
+            "median_wall_s": 0.54,
+            "parts_changed": 2,
+            "phases_last_run": {
+              "edit": 0.001,
+              "import": 0.056,
+              "open": 0.041,
+              "save": 0.417
+            },
+            "status": "ok",
+            "walls": [
+              0.54,
+              0.57,
+              0.54,
+              0.56,
+              0.54
+            ]
+          }
+        }
+      }
+    }
+  },
+  "load_avg_end": [
+    6.30029296875,
+    6.9404296875,
+    7.3232421875
+  ],
+  "load_avg_start": [
+    5.0224609375,
+    7.12060546875,
+    7.43701171875
+  ],
+  "runs": 5
+}

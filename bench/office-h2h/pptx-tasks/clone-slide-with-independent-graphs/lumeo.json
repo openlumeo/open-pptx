@@ -1,0 +1,46 @@
+{
+  "ops": [
+    {
+      "op": "duplicate_slide",
+      "slide": "Quarterly forecast"
+    },
+    {
+      "op": "replace_text",
+      "target": {
+        "slide": "s3",
+        "shape": "Slide Title 2",
+        "text": "Quarterly forecast"
+      },
+      "with": "Quarterly forecast — COPY"
+    },
+    {
+      "op": "set_chart_data",
+      "target": {
+        "slide": "s3",
+        "shape": "Scenario forecast"
+      },
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "series": [
+        {
+          "name": "Clone",
+          "values": [
+            16,
+            22,
+            29,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "op": "set_notes",
+      "slide": "s3",
+      "text": "Upside scenario for the planning discussion."
+    }
+  ]
+}

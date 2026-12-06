@@ -1,0 +1,1699 @@
+{
+  "autofit_freeze_scale": {
+    "deck": "autofit_scale",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bodyPr": "<ns0:bodyPr xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:noAutofit /></ns0:bodyPr>",
+        "line_spacing": [],
+        "run_sizes": [
+          [
+            0,
+            1750
+          ],
+          [
+            1,
+            1500
+          ]
+        ],
+        "text": "Top point about the plan\nDetail point under it"
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "freeze_autofit",
+        "target": {
+          "shape": "Content Placeholder 2",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bodyPr": "<ns0:bodyPr xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:noAutofit /></ns0:bodyPr>",
+        "line_spacing": [],
+        "run_sizes": [
+          [
+            0,
+            1750
+          ],
+          [
+            1,
+            1500
+          ]
+        ],
+        "text": "Top point about the plan\nDetail point under it"
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "freeze_autofit",
+    "paper_params": {
+      "name": "Content Placeholder 2",
+      "resolve": true,
+      "slide": 0
+    }
+  },
+  "autofit_freeze_spacing": {
+    "analyst_note": "paper refused: normalize_autofit cannot freeze a line-spacing reduction when the line spacing is inherited. Lumeo wrote 72% (the inherited 90% times 0.8); subtracting 20 points (70%) is the other reading, so spacing is recorded, not judged.",
+    "deck": "autofit_spacing",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bodyPr": "<ns0:bodyPr xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:noAutofit /></ns0:bodyPr>",
+        "line_spacing": [
+          "<ns0:lnSpc xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:spcPct val=\"72000\" /></ns0:lnSpc>",
+          "<ns0:lnSpc xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:spcPct val=\"72000\" /></ns0:lnSpc>"
+        ],
+        "run_sizes": [
+          [
+            0,
+            1750
+          ],
+          [
+            1,
+            1500
+          ]
+        ],
+        "text": "Top point about the plan\nDetail point under it"
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": [
+        "s1/shape:3/p1 has space before or after it; PowerPoint may also have tightened that while shrinking, and it is kept as stored",
+        "s1/shape:3/p2 has space before or after it; PowerPoint may also have tightened that while shrinking, and it is kept as stored"
+      ]
+    },
+    "lumeo_ops": [
+      {
+        "op": "freeze_autofit",
+        "target": {
+          "shape": "Content Placeholder 2",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "cannot freeze line-spacing reduction 20.0%: paragraph 0 of shape 'Content Placeholder 2' has no explicit line spacing (set paragraph.line_spacing on every paragraph first; resolve=True resolves font sizes only \u2014 spacing resolution is not supported in this version)",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "freeze_autofit",
+    "paper_params": {
+      "name": "Content Placeholder 2",
+      "resolve": true,
+      "slide": 0
+    }
+  },
+  "autofit_replace": {
+    "analyst_note": "both sides wrote the much longer text and kept normAutofit fontScale=62.5% with no warning (first run). After fix 2 Lumeo warns that the stored scale is stale and names freeze_autofit.",
+    "deck": "autofit_scale",
+    "expect": "record",
+    "lumeo": {
+      "criterion_met": null,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bodyPr": "<ns0:bodyPr xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:normAutofit fontScale=\"62500\" /></ns0:bodyPr>",
+        "text": "Top point that now runs to a much longer sentence, written to overflow the box it sits in by a wide margin, twice over the plan\nDetail point under it"
+      },
+      "outcome": "recorded",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": [
+        "s1/shape:3 shrinks its text to fit; the stored font scale 62.5% was computed for the old text and this edit does not recompute it (PowerPoint shows the new text at that scale until it is edited there, so it can overflow). freeze_autofit {\"target\": \"s1/shape:3\"} before the edit keeps the shown size as explicit sizes"
+      ]
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "point about"
+        },
+        "with": "point that now runs to a much longer sentence, written to overflow the box it sits in by a wide margin, twice over"
+      }
+    ],
+    "paper": {
+      "criterion_met": null,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bodyPr": "<ns0:bodyPr xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:normAutofit fontScale=\"62500\" /></ns0:bodyPr>",
+        "text": "Top point that now runs to a much longer sentence, written to overflow the box it sits in by a wide margin, twice over the plan\nDetail point under it"
+      },
+      "outcome": "recorded",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "find": "point about",
+      "new": "point that now runs to a much longer sentence, written to overflow the box it sits in by a wide margin, twice over"
+    }
+  },
+  "clone_chart": {
+    "deck": "chart_one",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "charts": [
+          "ppt/charts/chart1.xml",
+          "ppt/charts/chart2.xml",
+          null
+        ],
+        "strict_valid": true,
+        "titles": [
+          "Numbers",
+          "Numbers",
+          "Summary"
+        ],
+        "workbooks": [
+          "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+          "ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx",
+          null
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "duplicate_slide",
+        "slide": "s1"
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "charts": [
+          "ppt/charts/chart1.xml",
+          "ppt/charts/chart2.xml",
+          null
+        ],
+        "strict_valid": true,
+        "titles": [
+          "Numbers",
+          "Numbers",
+          "Summary"
+        ],
+        "workbooks": [
+          "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+          "ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx",
+          null
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "clone_slide",
+    "paper_params": {
+      "slide": 0
+    }
+  },
+  "copy_chart_shape": {
+    "deck": "chart_one",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "charts": [
+          "ppt/charts/chart1.xml",
+          "ppt/charts/chart2.xml"
+        ],
+        "strict_valid": true,
+        "workbooks": [
+          "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+          "ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "copy_shape",
+        "target": {
+          "shape": "Sales A",
+          "slide": "s1"
+        },
+        "to": "s2"
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "charts": [
+          "ppt/charts/chart1.xml",
+          "ppt/charts/chart2.xml"
+        ],
+        "strict_valid": true,
+        "workbooks": [
+          "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+          "ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "copy_shape",
+    "paper_params": {
+      "name": "Sales A",
+      "slide": 0,
+      "to": 1
+    }
+  },
+  "delete_linked": {
+    "analyst_note": "paper refused: 'slide part has additional inbound relationship aliases' (the link from s3). Lumeo removed the link's relationship and its hlinkClick, kept the text.",
+    "deck": "linked",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "jump_text": "Go to the target",
+        "rels_to_deleted": [],
+        "slide2_present": false,
+        "titles": [
+          "Start",
+          "Index"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "delete_slide",
+        "slide": "s2"
+      }
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "slide deletion refused: slide part has additional inbound relationship aliases",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "delete_slide",
+    "paper_params": {
+      "slide": 1
+    }
+  },
+  "delete_sections": {
+    "deck": "sections",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "old_slide2_present": false,
+        "sections": [
+          [
+            "Intro",
+            [
+              256
+            ]
+          ],
+          [
+            "Middle",
+            []
+          ],
+          [
+            "End",
+            [
+              258,
+              259
+            ]
+          ]
+        ],
+        "show": [
+          [
+            "ppt/slides/slide1.xml",
+            "ppt/slides/slide4.xml"
+          ]
+        ],
+        "titles": [
+          "Intro slide",
+          "Third slide",
+          "Last slide"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": [
+        "section 'Middle' is empty now; delete_section removes it"
+      ]
+    },
+    "lumeo_ops": [
+      {
+        "op": "delete_slide",
+        "slide": "s2"
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "old_slide2_present": false,
+        "sections": [
+          [
+            "Intro",
+            [
+              256
+            ]
+          ],
+          [
+            "Middle",
+            []
+          ],
+          [
+            "End",
+            [
+              258,
+              259
+            ]
+          ]
+        ],
+        "show": [
+          [
+            "ppt/slides/slide1.xml",
+            "ppt/slides/slide4.xml"
+          ]
+        ],
+        "titles": [
+          "Intro slide",
+          "Third slide",
+          "Last slide"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "delete_slide",
+    "paper_params": {
+      "slide": 1
+    }
+  },
+  "delete_with_chart": {
+    "deck": "delete_chart",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "chart_parts": [],
+        "titles": [
+          "Start"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "delete_slide",
+        "slide": "s2"
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "chart_parts": [],
+        "titles": [
+          "Start"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "delete_slide",
+    "paper_params": {
+      "slide": 1
+    }
+  },
+  "duplicate_names": {
+    "deck": "dupnames",
+    "expect": "refuse",
+    "lumeo": {
+      "kind": "ambiguous_target",
+      "message": "2 shapes on s1 are named 'Note box': shape:3 'Note box' (shape, text 'first'); shape:4 'Note box' (shape, text 'second'); name one by its id",
+      "options": [
+        {
+          "label": "Use shape:3 'Note box' (shape, text 'first')",
+          "ops": [
+            {
+              "name": "Callout",
+              "op": "rename_shape",
+              "target": {
+                "shape": 3,
+                "slide": "s1"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Use shape:4 'Note box' (shape, text 'second')",
+          "ops": [
+            {
+              "name": "Callout",
+              "op": "rename_shape",
+              "target": {
+                "shape": 4,
+                "slide": "s1"
+              }
+            }
+          ]
+        }
+      ],
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused",
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "name": "Callout",
+        "op": "rename_shape",
+        "target": {
+          "shape": "Note box",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "kind": "AmbiguousTargetError",
+      "message": "2 shape shapes on this slide are named 'Note box'; refusing to pick one",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "rename_shape",
+    "paper_params": {
+      "name": "Note box",
+      "new": "Callout",
+      "slide": 0
+    }
+  },
+  "group_delete_member": {
+    "deck": "group",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "inner_a_count": 0,
+        "inner_b": [
+          2743200,
+          914400,
+          1828800,
+          1828800
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "delete_shape",
+        "target": {
+          "shape": "Inner A",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "kind": "TargetNotFoundError",
+      "message": "shape 'Inner A' is not a direct member of this shape collection (grouped shapes must be deleted with their group)",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "delete_shape",
+    "paper_params": {
+      "name": "Inner A",
+      "slide": 0
+    }
+  },
+  "group_move": {
+    "analyst_note": "paper: shape.left/top (upstream python-pptx setters) wrote the values into the group's child space, so Inner B landed at slide (11in, 3in), outside its group, instead of (5in, 1in). Lumeo converted the slide position through the group transform.",
+    "deck": "group",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "inner_a": [
+          914400,
+          914400,
+          1828800,
+          1828800
+        ],
+        "inner_b": [
+          4572000,
+          914400,
+          1828800,
+          1828800
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "left": 5,
+        "op": "set_geometry",
+        "target": {
+          "shape": "Inner B",
+          "slide": "s1"
+        },
+        "top": 1
+      }
+    ],
+    "paper": {
+      "criterion_met": false,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "inner_a": [
+          914400,
+          914400,
+          1828800,
+          1828800
+        ],
+        "inner_b": [
+          10058400,
+          2743200,
+          1828800,
+          1828800
+        ]
+      },
+      "outcome": "silently_wrong",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "set_geometry",
+    "paper_params": {
+      "left": 4572000,
+      "name": "Inner B",
+      "slide": 0,
+      "top": 914400
+    }
+  },
+  "group_text": {
+    "deck": "group",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "inner_a": "alpha",
+        "inner_b": "gamma"
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "beta"
+        },
+        "with": "gamma"
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "inner_a": "alpha",
+        "inner_b": "gamma"
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "find": "beta",
+      "new": "gamma"
+    }
+  },
+  "inputs": {
+    "autofit_scale": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "autofit_spacing": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "chart_one": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "delete_chart": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "dupnames": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "group": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "img_rid": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "img_slides": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "linked": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "notes_absent": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "notes_no_master": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "placeholder": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "replace_notes": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "sections": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "shared_chart": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "shared_wb": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "split": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    },
+    "table": {
+      "failure_count": 0,
+      "failures": [],
+      "ok": true
+    }
+  },
+  "notes_absent": {
+    "analyst_note": "paper refused by design: replace_notes_text never creates a notes page (its docs point at notes_slide, which creates one without the guarded checks).",
+    "deck": "notes_absent",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "back_to_slide": true,
+        "notes_master": [
+          "ppt/notesMasters/notesMaster1.xml"
+        ],
+        "notes_part": "ppt/notesSlides/notesSlide2.xml",
+        "notes_text": "Remember the vote.",
+        "s1_notes_identical": true
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "set_notes",
+        "slide": "s2",
+        "text": "Remember the vote."
+      }
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "slide 257 has no notes slide; creating one is out of scope for this API (use notes_slide if you explicitly want creation)",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "set_notes",
+    "paper_params": {
+      "slide": 1,
+      "text": "Remember the vote."
+    }
+  },
+  "notes_no_master": {
+    "deck": "notes_no_master",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "back_to_slide": true,
+        "notesMasterIdLst": true,
+        "notes_master": [
+          "ppt/notesMasters/notesMaster1.xml"
+        ],
+        "notes_part": "ppt/notesSlides/notesSlide1.xml",
+        "notes_text": "Remember the vote."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "set_notes",
+        "slide": "s1",
+        "text": "Remember the vote."
+      }
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "slide 256 has no notes slide; creating one is out of scope for this API (use notes_slide if you explicitly want creation)",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "set_notes",
+    "paper_params": {
+      "slide": 0,
+      "text": "Remember the vote."
+    }
+  },
+  "placeholder_move": {
+    "analyst_note": "paper: setting left on a placeholder that inherits its position wrote <a:xfrm><a:off x=... y=\"0\"/></a:xfrm> with no a:ext: the top jumps to 0 and the size is no longer the inherited one. The output still passes Paper's own package checks. Lumeo wrote the full inherited geometry with the new left.",
+    "deck": "placeholder",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "ext": [
+          10515600,
+          4351338
+        ],
+        "off": [
+          1828800,
+          1825625
+        ],
+        "xfrm": "<ns0:xfrm xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:off x=\"1828800\" y=\"1825625\" /><ns0:ext cx=\"10515600\" cy=\"4351338\" /></ns0:xfrm>"
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "left": 2,
+        "op": "set_geometry",
+        "target": {
+          "shape": "Content Placeholder 2",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "criterion_met": false,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "ext": null,
+        "off": [
+          1828800,
+          0
+        ],
+        "xfrm": "<ns0:xfrm xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><ns0:off x=\"1828800\" y=\"0\" /></ns0:xfrm>"
+      },
+      "outcome": "silently_wrong",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "set_geometry",
+    "paper_params": {
+      "left": 1828800,
+      "name": "Content Placeholder 2",
+      "slide": 0
+    }
+  },
+  "replace_with_notes": {
+    "deck": "replace_notes",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "notes_parts_before_after": [
+          1,
+          1
+        ],
+        "texts": [
+          "The funding is set.",
+          "Explain the funding line.",
+          "A second funding review.",
+          ""
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "all": true,
+        "op": "replace_text",
+        "target": {
+          "text": "budget"
+        },
+        "with": "funding"
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "notes_parts_before_after": [
+          1,
+          1
+        ],
+        "texts": [
+          "The funding is set.",
+          "Explain the funding line.",
+          "A second funding review.",
+          ""
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "replace_all",
+    "paper_params": {
+      "find": "budget",
+      "include_notes": true,
+      "new": "funding"
+    }
+  },
+  "shared_chart": {
+    "analyst_note": "paper refused (shared chart part); Lumeo copied the chart and its workbook for Sales A, Sales B kept its own. Both count as right (expect either).",
+    "deck": "shared_chart",
+    "expect": "either",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "a": [
+          {
+            "cats": [
+              "Q1",
+              "Q2",
+              "Q3"
+            ],
+            "name": "Units",
+            "vals": [
+              10.0,
+              20.0,
+              30.0
+            ]
+          }
+        ],
+        "a_new": true,
+        "b": [
+          {
+            "cats": [
+              "North",
+              "South",
+              "East"
+            ],
+            "name": "Units",
+            "vals": [
+              4.0,
+              7.0,
+              2.0
+            ]
+          }
+        ],
+        "b_old": true,
+        "chart_parts": [
+          "ppt/charts/chart2.xml",
+          "ppt/charts/chart1.xml"
+        ],
+        "workbooks": [
+          "ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx",
+          "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "categories": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "op": "set_chart_data",
+        "series": [
+          {
+            "name": "Units",
+            "values": [
+              10,
+              20,
+              30
+            ]
+          }
+        ],
+        "target": {
+          "shape": "Sales A",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "chart part is shared by multiple reachable chart shapes; replacing data would silently change every shape that shares it",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "chart_data",
+    "paper_params": {
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "name": "Sales A",
+      "series": [
+        {
+          "name": "Units",
+          "values": [
+            10,
+            20,
+            30
+          ]
+        }
+      ],
+      "slide": 0
+    }
+  },
+  "shared_image_rid": {
+    "deck": "img_rid",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "a_crop_same": true,
+        "a_geometry_same": true,
+        "a_new": true,
+        "b_old": true
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_image",
+        "path": "WORK/traps/new-logo.png",
+        "target": {
+          "shape": "Logo A",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "a_crop_same": true,
+        "a_geometry_same": true,
+        "a_new": true,
+        "b_old": true
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "replace_image",
+    "paper_params": {
+      "image": "WORK/traps/new-logo.png",
+      "name": "Logo A",
+      "slide": 0
+    }
+  },
+  "shared_image_slides": {
+    "deck": "img_slides",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "a_crop_same": true,
+        "a_geometry_same": true,
+        "a_new": true,
+        "b_old": true
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_image",
+        "path": "WORK/traps/new-logo.png",
+        "target": {
+          "shape": "Logo A",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "a_crop_same": true,
+        "a_geometry_same": true,
+        "a_new": true,
+        "b_old": true
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "replace_image",
+    "paper_params": {
+      "image": "WORK/traps/new-logo.png",
+      "name": "Logo A",
+      "slide": 0
+    }
+  },
+  "shared_workbook": {
+    "analyst_note": "paper refused (shared workbook); Lumeo gave Sales A's chart its own workbook first. Both right.",
+    "deck": "shared_wb",
+    "expect": "either",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "a": [
+          {
+            "cats": [
+              "Q1",
+              "Q2",
+              "Q3"
+            ],
+            "name": "Units",
+            "vals": [
+              10.0,
+              20.0,
+              30.0
+            ]
+          }
+        ],
+        "a_new": true,
+        "b": [
+          {
+            "cats": [
+              "North",
+              "South",
+              "East"
+            ],
+            "name": "Units",
+            "vals": [
+              4.0,
+              7.0,
+              2.0
+            ]
+          }
+        ],
+        "b_old": true,
+        "chart_parts": [
+          "ppt/charts/chart1.xml",
+          "ppt/charts/chart2.xml"
+        ],
+        "workbooks": [
+          "ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx",
+          "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx"
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "categories": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "op": "set_chart_data",
+        "series": [
+          {
+            "name": "Units",
+            "values": [
+              10,
+              20,
+              30
+            ]
+          }
+        ],
+        "target": {
+          "shape": "Sales A",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "chart workbook is shared by another reachable chart; replacing data would silently change that chart's workbook",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "chart_data",
+    "paper_params": {
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "name": "Sales A",
+      "series": [
+        {
+          "name": "Units",
+          "values": [
+            10,
+            20,
+            30
+          ]
+        }
+      ],
+      "slide": 0
+    }
+  },
+  "split_runs": {
+    "analyst_note": "paper: the replacement took the formatting of the run where the match starts (bold), and so did the unchanged letters ' re' (was italic) and 'port' (was underlined); its docstring says boundary fragments keep their run properties, but the fragments inside the match are rewritten. Lumeo kept every unchanged letter's formatting.",
+    "deck": "split",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "format_mismatches": [],
+        "text": "The annual report is due."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "quarterly report"
+        },
+        "with": "annual report"
+      }
+    ],
+    "paper": {
+      "criterion_met": false,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "format_mismatches": [
+          [
+            " ",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "r",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "e",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "p",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "o",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "r",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "t",
+            [
+              true,
+              false,
+              false
+            ]
+          ]
+        ],
+        "text": "The annual report is due."
+      },
+      "outcome": "silently_wrong",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      }
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "find": "quarterly report",
+      "new": "annual report"
+    }
+  },
+  "table_row_in_merge": {
+    "analyst_note": "paper refused: inserting between the merged rows 'would cut through merged cell'. Lumeo grew the merge (rowSpan 3) and made the new row's first cell a continuation.",
+    "deck": "table",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "rows": [
+          [
+            {
+              "rowSpan": null,
+              "text": "Item",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "Owner",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "Due",
+              "vMerge": null
+            }
+          ],
+          [
+            {
+              "rowSpan": "3",
+              "text": "Survey",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "Ana",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "May",
+              "vMerge": null
+            }
+          ],
+          [
+            {
+              "rowSpan": null,
+              "text": "",
+              "vMerge": "1"
+            },
+            {
+              "rowSpan": null,
+              "text": "",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "",
+              "vMerge": null
+            }
+          ],
+          [
+            {
+              "rowSpan": null,
+              "text": "",
+              "vMerge": "1"
+            },
+            {
+              "rowSpan": null,
+              "text": "Ben",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "June",
+              "vMerge": null
+            }
+          ],
+          [
+            {
+              "rowSpan": null,
+              "text": "Report",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "Cleo",
+              "vMerge": null
+            },
+            {
+              "rowSpan": null,
+              "text": "July",
+              "vMerge": null
+            }
+          ]
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok",
+      "valid": {
+        "failure_count": 0,
+        "failures": [],
+        "ok": true
+      },
+      "warnings": null
+    },
+    "lumeo_ops": [
+      {
+        "after": 2,
+        "op": "insert_table_row",
+        "target": {
+          "shape": "Plan",
+          "slide": "s1"
+        }
+      }
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "inserting a row between rows 1 and 2 would cut through merged cell (1, 0) spanning rows 1..2, columns 0..0; split the merge first (cell.split()) or operate outside the merged region",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "insert_row",
+    "paper_params": {
+      "after": 1,
+      "copy_format_from": 1,
+      "name": "Plan",
+      "slide": 0
+    }
+  }
+}

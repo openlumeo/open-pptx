@@ -1,0 +1,1908 @@
+{
+  "appearance-preserving-slide-handoff": {
+    "lumeo": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "91b2a99525cc7c16c0e84d49817e6a294a799cdf2668190b678477e31e545a90",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "slide_imported": [
+                    "s3 appearance=keep_look from=WORK/pptx-tasks/appearance-preserving-slide-handoff/lumeo/app/eval_fixtures/pptx/partner-launch.pptx s1 layout=Blank part=ppt/slides/slide3.xml parts_added=ppt/media/image1.png,ppt/notesSlides/notesSlide2.xml slide_id=258 title=Partner launch readiness"
+                  ]
+                },
+                "side_effects": [
+                  "notes_master_listed ppt/notesMasters/notesMaster1.xml why=the deck's notes master was not in its notes master list; the imported speaker notes use it",
+                  "look_written s3/shape:2 now=an ordinary shape (its text stays editable) values_written=14 was_placeholder=idx=0 type=title",
+                  "look_written s3/shape:3 now=an ordinary shape (its text stays editable) values_written=24 was_placeholder=idx=1 type=obj",
+                  "look_written s3 theme_colors_fixed=3 theme_fonts_fixed=9"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/appearance-preserving-slide-handoff/lumeo/app/evals/appearance-preserving-slide-handoff/output.pptx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "4c09fd055d745828a3b4d312d573729fd95d34dbbf5099697ddcb0569c81e422",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "chart-data-update-with-isolation": {
+    "lumeo": {
+      "grade": {
+        "checks": 234,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "575d191746d0a50eec0d0f5d7b92f5c9d95be1f7d3a4b74472c84374f0b1fbe0",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "chart_data": [
+                    "s4/shape:8 categories=Q1,Q2,Q3,Q4 series=name=ARR values=10,12,17,21 -> categories=North,South series=name=FY27 values=10,20",
+                    "s4/shape:9 categories=Q1,Q2,Q3,Q4 series=name=ARR values=5,9,13,20 -> categories=North,South series=name=FY27 values=11,21",
+                    "s5/shape:8 categories=Q1,Q2,Q3,Q4 series=name=ARR values=7,8,11,15 -> categories=North,South series=name=FY27 values=12,22",
+                    "s5/shape:10 categories=Q1,Q2,Q3,Q4 series=name=ARR values=4,7,9,12 -> categories=North,South series=name=FY27 values=3,6"
+                  ]
+                },
+                "side_effects": [
+                  "workbook_data ppt/embeddings/independent-category.xlsx: Sheet1!A1:B3 series names, categories and values written",
+                  "workbook_cells_cleared ppt/embeddings/independent-category.xlsx: Sheet1 A4=Midwest,B4=16.7 -> removed",
+                  "chart_linked_to_workbook s4/shape:8 values stored in the chart -> Sheet1!A1:B3",
+                  "workbook_data ppt/embeddings/shared-frame-a.xlsx: Sheet1!A1:B3 series names, categories and values written",
+                  "workbook_cells_cleared ppt/embeddings/shared-frame-a.xlsx: Sheet1 A4=Midwest,B4=16.7 -> removed",
+                  "chart_linked_to_workbook s4/shape:9 values stored in the chart -> Sheet1!A1:B3",
+                  "workbook_data ppt/embeddings/shared-workbook-a.xlsx: Sheet1!A1:B3 series names, categories and values written",
+                  "workbook_cells_cleared ppt/embeddings/shared-workbook-a.xlsx: Sheet1 A4=Midwest,B4=16.7 -> removed",
+                  "chart_linked_to_workbook s5/shape:8 values stored in the chart -> Sheet1!A1:B3"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/chart-data-update-with-isolation/lumeo/app/evals/chart-data-update-with-isolation/output.pptx",
+              "verify": "passed",
+              "warnings": [
+                "s4/shape:8's data was stored in the chart, so its workbook ppt/embeddings/independent-category.xlsx was not linked to it; the chart now uses Sheet1!A1:B3, and the sheet's other cells (C1, C2, C3, C4) were left as they were (PowerPoint's Edit Data shows them beside the chart's data)",
+                "s4/shape:9's data was stored in the chart, so its workbook ppt/embeddings/shared-frame-a.xlsx was not linked to it; the chart now uses Sheet1!A1:B3, and the sheet's other cells (C1, C2, C3, C4) were left as they were (PowerPoint's Edit Data shows them beside the chart's data)",
+                "s5/shape:8's data was stored in the chart, so its workbook ppt/embeddings/shared-workbook-a.xlsx was not linked to it; the chart now uses Sheet1!A1:B3, and the sheet's other cells (C1, C2, C3, C4) were left as they were (PowerPoint's Edit Data shows them beside the chart's data)"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 234,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "d94b38eb5d9c732575764c4bc6e5c0c6216a4512f5dd700d03151432e4af4ed5",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "clone-slide-with-independent-graphs": {
+    "lumeo": {
+      "grade": {
+        "checks": 122,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "5a63e3aa9c834c705df50c9d3682454866f96e50ff36def84f71276061f67b33",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "chart_data": [
+                    "s3/shape:8 categories=Q1,Q2,Q3,Q4 series=name=ARR values=14,18,23,30 -> categories=Q1,Q2,Q3,Q4 series=name=Clone values=16,22,29,38"
+                  ],
+                  "slide_added": [
+                    "s3 copy_of=s2 part=ppt/slides/slide7.xml"
+                  ],
+                  "text": [
+                    "s3/shape:1/p1 Quarterly forecast -> Quarterly forecast \u2014 COPY",
+                    "s3/notes/p1 Clone notes seed: edit the clone only -> Upside scenario for the planning discussion."
+                  ]
+                },
+                "shifted": [
+                  "slide_position s3 s3 -> s4",
+                  "slide_position s4 s4 -> s5",
+                  "slide_position s5 s5 -> s6",
+                  "slide_position s6 s6 -> s7"
+                ],
+                "side_effects": [
+                  "parts_copied s3 ppt/embeddings/clone-target1.xlsx,ppt/notesSlides/notesSlide7.xml,ppt/slides/charts/chart2.xml",
+                  "parts_shared s3 ppt/slideLayouts/slideLayout3.xml,ppt/media/image.jpeg,ppt/notesMasters/notesMaster1.xml",
+                  "ids_renewed s3 4 creation/field id(s) made new so the copy is its own slide",
+                  "section s3 Work",
+                  "workbook_data ppt/embeddings/clone-target1.xlsx: Sheet1!A1:B5 series names, categories and values written",
+                  "chart_linked_to_workbook s3/shape:8 values stored in the chart -> Sheet1!A1:B5"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/clone-slide-with-independent-graphs/lumeo/app/evals/clone-slide-with-independent-graphs/output.pptx",
+              "verify": "passed",
+              "warnings": [
+                "s3/shape:8's data was stored in the chart, so its workbook ppt/embeddings/clone-target1.xlsx was not linked to it; the chart now uses Sheet1!A1:B5, and the sheet's other cells (C1, C2, C3, C4) were left as they were (PowerPoint's Edit Data shows them beside the chart's data)"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 122,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "a08a5a1f6872efe7e74991b8548495a023d84b4a6c8d941fcf77614f5b09f2e5",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "cross-deck-slide-import": {
+    "lumeo": {
+      "grade": {
+        "checks": 92,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "ecc3f724e1bedfebc86ad18fc037a72630367024f3aeb02ad64dc9a9a1656403",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "slide_imported": [
+                    "s6 appearance=destination_layout from=WORK/pptx-tasks/cross-deck-slide-import/lumeo/app/eval_fixtures/pptx/eval_fixture_pair_source.pptx s1 layout=House content part=ppt/slides/slide6.xml parts_added=ppt/charts/chart2.xml,ppt/embeddings/Microsoft_Excel_Sheet2.xlsx,ppt/media/image1.png,ppt/notesSlides/notesSlide2.xml slide_id=261 title=Partner growth plan"
+                  ]
+                },
+                "side_effects": [
+                  "notes_master_listed ppt/notesMasters/notesMaster1.xml why=the deck's notes master was not in its notes master list; the imported speaker notes use it",
+                  "placeholder_moved s6/shape:2 type=title -> layout_placeholder=Title 1 placeholder=type=title",
+                  "placeholder_moved s6/shape:3 idx=1 type=obj -> layout_placeholder=Content Placeholder 2 placeholder=idx=4 type=obj position=the layout's position_before=height=1.65 left=0.7 top=1.6 width=7.5"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/cross-deck-slide-import/lumeo/app/evals/cross-deck-slide-import/output.pptx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 92,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "57a9603468eab60fe66b8fa1674c229886d91b0aa1631e1df0b990395702baaf",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "freeze-autofit-with-explicit-sizing": {
+    "lumeo": {
+      "grade": {
+        "checks": 87,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "8b4b50c753842fa121bb1df464664e646f6558502f0a6721ca69d81c4fc3a385",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "autofit": [
+                    "s4/shape:3 font_scale_percent=62.5 from=the shape line_spacing_reduction_percent=20.0 mode=shrink -> mode=none",
+                    "s4/shape:4 font_scale_percent=72.0 from=the shape line_spacing_reduction_percent=12.0 mode=shrink -> mode=none"
+                  ],
+                  "line_spacing_percent": [
+                    "s4/shape:3/p1 from=the paragraph percent=115.0 reduced_by_percent=20.0 -> 92.0",
+                    "s4/shape:3/p2 from=the paragraph percent=115.0 reduced_by_percent=20.0 -> 92.0",
+                    "s4/shape:4/p1 from=the paragraph percent=110.0 reduced_by_percent=12.0 -> 96.8"
+                  ],
+                  "text_size_pt": [
+                    "s4/shape:3/p1 shown_at_percent=62.5 size_pt=22.5 -> 14.06",
+                    "s4/shape:3/p2 shown_at_percent=62.5 size_pt=22.5 -> 14.06",
+                    "s4/shape:4/p1 shown_at_percent=72.0 size_pt=15.0 -> 14.0"
+                  ]
+                }
+              },
+              "saved": "WORK/pptx-tasks/freeze-autofit-with-explicit-sizing/lumeo/app/evals/freeze-autofit-with-explicit-sizing/output.pptx",
+              "verify": "passed",
+              "warnings": [
+                "s4/shape:4: text shown below the minimum was raised to it, so it may no longer fit the shape"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 87,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "1adba84f197f2c479726e3bb39cd6bc86b872446134771f0db35314d830067fa",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "group-aware-shape-targeting": {
+    "lumeo": {
+      "grade": {
+        "checks": 108,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "d31faecc4a87486cca8ec8eda9a0e1418d79b7eb9167fe6122d2ff5b08f05476",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "shape": [
+                    "s2/shape:3 Old account caption -> removed"
+                  ],
+                  "text": [
+                    "s2/shape:4/p1 ACME ARR -> NORTHSTAR ARR"
+                  ],
+                  "z_order": [
+                    "s5/shape:10 of=5 order=shape:1,shape:2,shape:3,shape:4,shape:10 z=4 -> of=5 order=shape:1,shape:2,shape:10,shape:3,shape:4 z=2"
+                  ]
+                }
+              },
+              "saved": "WORK/pptx-tasks/group-aware-shape-targeting/lumeo/app/evals/group-aware-shape-targeting/group-aware-shape-targeting.pptx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 108,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "afdb32ba3c4b6e3108c936b89199b23d737d05e8fbe15b62e7f8f83606455df0",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "isolate-shared-image-replacement": {
+    "lumeo": {
+      "grade": {
+        "checks": 126,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "2aa474fd8f9bc935403587c52390bfd117eaf4849d6454e9dfc8f915aa70865a",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "image": [
+                    "s2/shape:8 bytes=8581 part=ppt/media/image.png pixels=600,300 relationship=R8e550292277947a8 -> bytes=8214 content_type=image/png part=ppt/media/image1.png pixels=600,300 relationship=R8e550292277947a8",
+                    "s7/shape:4 bytes=8581 part=ppt/media/image.png pixels=600,300 relationship=rId2 -> bytes=19837 content_type=image/jpeg part=ppt/media/image1.jpeg pixels=600,300 relationship=rId4"
+                  ]
+                },
+                "side_effects": [
+                  "image_unshared ppt/media/image.png kept for the pictures that still show it, in ppt/slides/slide2.xml, ppt/slides/slide7.xml",
+                  "image_unshared ppt/media/image.png kept for the pictures that still show it, in ppt/slides/slide2.xml, ppt/slides/slide7.xml"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/isolate-shared-image-replacement/lumeo/app/evals/isolate-shared-image-replacement/output.pptx",
+              "verify": "passed",
+              "warnings": [
+                "s7/shape:4 keeps its alt text 'image.png', written for the old image"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 126,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "e7ffd899cc59f870d8320d10366721bd3fa2170c94303fb6c4745cde98a72310",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "layout-rebind-with-style-preservation": {
+    "lumeo": {
+      "grade": {
+        "checks": 82,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "4272b635432829a8762106cc6fa1cb813bb71623b6327d4f9a62c3851beae006",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "layout": [
+                    "s3 Perception Blue Body -> House Blue"
+                  ],
+                  "placeholder": [
+                    "s3/shape:3 idx=1 type=body -> idx=4 layout_placeholder=placeholder_3 type=subTitle"
+                  ]
+                }
+              },
+              "saved": "WORK/pptx-tasks/layout-rebind-with-style-preservation/lumeo/app/evals/layout-rebind-with-style-preservation/output.pptx",
+              "verify": "passed",
+              "warnings": [
+                "s3/shape:3 'Market summary' had no direct character formatting: it already follows the layout's styles"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 82,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "bbccd2be1ceaa00d3ed8074be6f33261b47bc00ad42cbf45af8e3aa3aef7e769",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "merge-safe-table-expansion": {
+    "lumeo": {
+      "grade": {
+        "checks": 50,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "b16d5a86c36d5967357c75c95dc5564c9674adcd2271b3513d3822ebabebe629",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "cells_merged": [
+                    "s1/shape:3/r1/c1 r1/c1 (1x5) -> r1/c1:r1/c6 (1 rows x 6 columns)"
+                  ],
+                  "column_inserted": [
+                    "s1/shape:3/c6 format_from=c5 values=,FY27 Q1,20,17,16,15 width=2.0"
+                  ],
+                  "row_inserted": [
+                    "s1/shape:3/r6 format_from=r5 height=0.55 values=Central,7,8,9,10,11"
+                  ]
+                },
+                "shifted": [
+                  "rows_renumbered s1/shape:3 r6..r6 -> r7..r7"
+                ],
+                "side_effects": [
+                  "frame_width s1/shape:3 10.0 -> 12.0",
+                  "frame_height s1/shape:3 3.3 -> 3.85"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/merge-safe-table-expansion/lumeo/app/evals/merge-safe-table-expansion/output.pptx",
+              "verify": "passed",
+              "warnings": [
+                "the merged cell(s) r1/c1 of s1/shape:3 end beside the new column and were not extended over it; to extend one, merge_table_cells from its first cell to the new column"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 50,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "52d7e4bc219f8b4260fc8ada899fe65bd9ad413bd1ee37f8de112f30f50615fc",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "notes-edit-without-materialization": {
+    "lumeo": {
+      "grade": {
+        "checks": 92,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "7731cd1e73dc2e403b5b9926b89bf7ecf7dd6e597b4a29556eabcc5f67b59bee",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "text": [
+                    "s5/notes/p1 Internal review: ACME confidential -> Internal review: NORTHSTAR internal review only"
+                  ]
+                }
+              },
+              "saved": "WORK/pptx-tasks/notes-edit-without-materialization/lumeo/app/evals/notes-edit-without-materialization/output.pptx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 92,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "3ce18e566e158e0b8778fb8899af0c26362c8835579e46dc0db7e1b5f4d1863f",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "relationship-safe-shape-copy": {
+    "lumeo": {
+      "grade": {
+        "checks": 165,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "052ad5f122c5e48e58af81c29c5461a11cd44b5379bc1c0c7afe006e0cc24b19",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "chart_data": [
+                    "s1/shape:4 categories=Q1,Q2,Q3,Q4 series=name=ARR values=10,12,17,21 -> categories=North,South series=name=Pipeline values=17,23"
+                  ],
+                  "shape_copied": [
+                    "s1/shape:4 s4/shape:8 -> geometry=height=4.6 left=0.5 top=1.8 width=8.0 name=Current forecast Copy",
+                    "s1/shape:5 s2/shape:8 -> geometry=height=1.5 left=9.0 top=1.8 width=2.7 name=Executive Logo",
+                    "s1/shape:6 s6/shape:4 -> geometry=height=0.9 left=9.0 top=3.8 width=3.6 name=Executive Link"
+                  ]
+                },
+                "side_effects": [
+                  "part_added ppt/embeddings/independent-category1.xlsx copy of ppt/embeddings/independent-category.xlsx",
+                  "part_added ppt/slides/charts/chart8.xml copy of ppt/slides/charts/chart1.xml",
+                  "relationships_added s1: relationships rId1",
+                  "relationships_added s1: relationships rId2",
+                  "relationships_added s1: relationships rId3",
+                  "workbook_data ppt/embeddings/independent-category1.xlsx: Sheet1!A1:B3 series names, categories and values written",
+                  "workbook_cells_cleared ppt/embeddings/independent-category1.xlsx: Sheet1 A4=Midwest,B4=16.7 -> removed",
+                  "chart_linked_to_workbook s1/shape:4 values stored in the chart -> Sheet1!A1:B3"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/relationship-safe-shape-copy/lumeo/app/evals/relationship-safe-shape-copy/relationship-safe-shape-copy.pptx",
+              "verify": "passed",
+              "warnings": [
+                "s1/shape:4's data was stored in the chart, so its workbook ppt/embeddings/independent-category1.xlsx was not linked to it; the chart now uses Sheet1!A1:B3, and the sheet's other cells (C1, C2, C3, C4) were left as they were (PowerPoint's Edit Data shows them beside the chart's data)"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 165,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "d03db7efa4fbaba22012406ad1e3ebb3060e347604bc14b9526164f03834879b",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "revision-review": {
+    "lumeo": {
+      "grade": {
+        "checks": 6,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "45ccc08fdfb4e2d785f0bc8f61e9651d706feaa61bff723bc9b2173b65affa69",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "a": {
+                "fingerprint": "727898a17a29c0243b48b2914f6ed3633c38dd6e3054ab1924d007d8c57346e2",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/agenda-before.pptx"
+              },
+              "b": {
+                "fingerprint": "f24a91b76bb35d5abcfcaa4833b007d807f42e0ef8f7374ae5277bb60052b22a",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/agenda-after.pptx"
+              },
+              "changes": [
+                {
+                  "bytes_after": 1259,
+                  "bytes_before": 1266,
+                  "kind": "modified",
+                  "part": "ppt/notesSlides/notesSlide1.xml"
+                },
+                {
+                  "bytes_after": 3315,
+                  "bytes_before": 3315,
+                  "kind": "modified",
+                  "part": "ppt/presentation.xml"
+                }
+              ],
+              "content": {
+                "changes": [
+                  {
+                    "after": [
+                      "Business overview",
+                      "Decisions",
+                      "Regional forecast"
+                    ],
+                    "before": [
+                      "Business overview",
+                      "Regional forecast",
+                      "Decisions"
+                    ],
+                    "kind": "slide_order",
+                    "shape_id": null,
+                    "slide": null,
+                    "slide_id": null,
+                    "slide_ids_after": [
+                      256,
+                      258,
+                      257
+                    ],
+                    "slide_ids_before": [
+                      256,
+                      257,
+                      258
+                    ],
+                    "slide_title": null
+                  },
+                  {
+                    "after": "Confirm the forecast with finance.",
+                    "before": "Confirm the forecast with regional leads.",
+                    "kind": "notes",
+                    "shape_id": null,
+                    "slide": "s3",
+                    "slide_id": 257,
+                    "slide_title": "Regional forecast"
+                  }
+                ],
+                "compared": "slides by slide id; per shape (by id): text, tables, list markers, run formatting, position and size, stacking of overlapping shapes; speaker notes. Not compared: charts, pictures, paragraph alignment and indentation, animations, transitions",
+                "not_shown": [],
+                "same_content": false,
+                "slides_after": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Business overview"
+                  },
+                  {
+                    "slide": "s2",
+                    "slide_id": 258,
+                    "title": "Decisions"
+                  },
+                  {
+                    "slide": "s3",
+                    "slide_id": 257,
+                    "title": "Regional forecast"
+                  }
+                ],
+                "slides_before": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Business overview"
+                  },
+                  {
+                    "slide": "s2",
+                    "slide_id": 257,
+                    "title": "Regional forecast"
+                  },
+                  {
+                    "slide": "s3",
+                    "slide_id": 258,
+                    "title": "Decisions"
+                  }
+                ]
+              },
+              "identical": false
+            },
+            "exit": 0,
+            "status": "ran"
+          },
+          {
+            "cli": {
+              "a": {
+                "fingerprint": "1c68bba5f4adb362fbc74958572e1f8b02fce490cef527c350dc14fe29e93427",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/copy-before.pptx"
+              },
+              "b": {
+                "fingerprint": "2fdb4fa8a7b2abe0ae7285606fc6275aba9aa9882af264e5684b737f18c78667",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/copy-after.pptx"
+              },
+              "changes": [
+                {
+                  "bytes_after": 2995,
+                  "bytes_before": 2700,
+                  "kind": "modified",
+                  "part": "ppt/slides/slide1.xml"
+                }
+              ],
+              "content": {
+                "changes": [
+                  {
+                    "after": [
+                      "Legal review is scheduled.",
+                      "Pilot launches in October.",
+                      "Support staffing is confirmed."
+                    ],
+                    "before": [
+                      "Pilot launches in October.",
+                      "Support staffing is confirmed."
+                    ],
+                    "kind": "text",
+                    "shape": "s1/shape:3",
+                    "shape_id": 3,
+                    "shape_name": "Summary",
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Delivery outlook"
+                  },
+                  {
+                    "after": [
+                      [
+                        "Region",
+                        "Pipeline"
+                      ],
+                      [
+                        "North",
+                        "$1.8m"
+                      ],
+                      [
+                        "South",
+                        "$1.4m"
+                      ],
+                      [
+                        "Central",
+                        "$0.6m"
+                      ]
+                    ],
+                    "before": [
+                      [
+                        "Region",
+                        "Pipeline"
+                      ],
+                      [
+                        "North",
+                        "$1.8m"
+                      ],
+                      [
+                        "South",
+                        "$1.2m"
+                      ]
+                    ],
+                    "kind": "table",
+                    "shape": "s1/shape:4",
+                    "shape_id": 4,
+                    "shape_name": "Forecast",
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Delivery outlook"
+                  },
+                  {
+                    "after": {
+                      "height": 2.133,
+                      "left": 0.7,
+                      "top": 3.5,
+                      "width": 7.0
+                    },
+                    "before": {
+                      "height": 1.6,
+                      "left": 0.7,
+                      "top": 3.5,
+                      "width": 7.0
+                    },
+                    "kind": "geometry",
+                    "shape": "s1/shape:4",
+                    "shape_id": 4,
+                    "shape_name": "Forecast",
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Delivery outlook"
+                  }
+                ],
+                "compared": "slides by slide id; per shape (by id): text, tables, list markers, run formatting, position and size, stacking of overlapping shapes; speaker notes. Not compared: charts, pictures, paragraph alignment and indentation, animations, transitions",
+                "not_shown": [],
+                "same_content": false,
+                "slides_after": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Delivery outlook"
+                  }
+                ],
+                "slides_before": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Delivery outlook"
+                  }
+                ]
+              },
+              "identical": false
+            },
+            "exit": 0,
+            "status": "ran"
+          },
+          {
+            "cli": {
+              "a": {
+                "fingerprint": "aa58cb92713b2138f65f9bd3402185e3ed9711f72e48922a42f108408ac6128b",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/brand-before.pptx"
+              },
+              "b": {
+                "fingerprint": "59fd5a0e059dff9256cf148525b0a8e1e5d812a7087ffe429c733a86c3cd80af",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/brand-after.pptx"
+              },
+              "changes": [
+                {
+                  "bytes_after": 1905,
+                  "bytes_before": 1967,
+                  "kind": "modified",
+                  "part": "ppt/slides/slide1.xml"
+                }
+              ],
+              "content": {
+                "changes": [
+                  {
+                    "after": [
+                      {
+                        "color_rgb": null,
+                        "font": null,
+                        "kind": "none",
+                        "level": 1,
+                        "marker": null,
+                        "size_pt": null
+                      }
+                    ],
+                    "before": [
+                      {
+                        "color_rgb": null,
+                        "font": "Aptos",
+                        "kind": "character",
+                        "level": 1,
+                        "marker": "\u2022",
+                        "size_pt": 18.0
+                      }
+                    ],
+                    "kind": "list",
+                    "shape": "s1/shape:3",
+                    "shape_id": 3,
+                    "shape_name": "Owner actions",
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Action items"
+                  },
+                  {
+                    "after": [
+                      {
+                        "color_rgb": null,
+                        "font": "Arial",
+                        "kind": "character",
+                        "level": 1,
+                        "marker": "\u2022",
+                        "size_pt": 16.0
+                      }
+                    ],
+                    "before": [
+                      {
+                        "color_rgb": null,
+                        "font": "Aptos",
+                        "kind": "character",
+                        "level": 1,
+                        "marker": "\u2022",
+                        "size_pt": 18.0
+                      }
+                    ],
+                    "kind": "list",
+                    "shape": "s1/shape:4",
+                    "shape_id": 4,
+                    "shape_name": "Finance actions",
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Action items"
+                  }
+                ],
+                "compared": "slides by slide id; per shape (by id): text, tables, list markers, run formatting, position and size, stacking of overlapping shapes; speaker notes. Not compared: charts, pictures, paragraph alignment and indentation, animations, transitions",
+                "not_shown": [],
+                "same_content": false,
+                "slides_after": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Action items"
+                  }
+                ],
+                "slides_before": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Action items"
+                  }
+                ]
+              },
+              "identical": false
+            },
+            "exit": 0,
+            "status": "ran"
+          },
+          {
+            "cli": {
+              "a": {
+                "fingerprint": "4e5b72f57dfa380f117140ce805cf1f2988d31630873e91b85d5c28d968fca77",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/handoff-before.pptx"
+              },
+              "b": {
+                "fingerprint": "170a6f8ffef802f3ab35c1170f8c313ff0db85cd1007051f5c54b7675d8ec61d",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/handoff-after.pptx"
+              },
+              "changes": [
+                {
+                  "bytes_after": 1861,
+                  "bytes_before": 1781,
+                  "kind": "modified",
+                  "part": "ppt/slides/slide1.xml"
+                }
+              ],
+              "content": {
+                "changes": [],
+                "compared": "slides by slide id; per shape (by id): text, tables, list markers, run formatting, position and size, stacking of overlapping shapes; speaker notes. Not compared: charts, pictures, paragraph alignment and indentation, animations, transitions",
+                "not_shown": [
+                  {
+                    "after": "Coverage copy",
+                    "before": "Summary",
+                    "kind": "renamed",
+                    "shape": "s1/shape:3",
+                    "shape_id": 3,
+                    "shape_name": "Coverage copy",
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Account coverage"
+                  },
+                  {
+                    "after": 2,
+                    "before": 1,
+                    "kind": "runs_resplit",
+                    "shape": "s1/shape:3",
+                    "shape_id": 3,
+                    "shape_name": "Coverage copy",
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Account coverage"
+                  },
+                  {
+                    "after": [
+                      2,
+                      4,
+                      3
+                    ],
+                    "before": [
+                      2,
+                      3,
+                      4
+                    ],
+                    "kind": "stacking",
+                    "pairs": [
+                      [
+                        4,
+                        3
+                      ]
+                    ],
+                    "shape_id": null,
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "slide_title": "Account coverage",
+                    "why": "the shapes that changed order do not overlap"
+                  }
+                ],
+                "same_content": true,
+                "slides_after": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Account coverage"
+                  }
+                ],
+                "slides_before": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Account coverage"
+                  }
+                ]
+              },
+              "identical": false
+            },
+            "exit": 0,
+            "status": "ran"
+          },
+          {
+            "cli": {
+              "a": {
+                "fingerprint": "4e5b72f57dfa380f117140ce805cf1f2988d31630873e91b85d5c28d968fca77",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/approved-before.pptx"
+              },
+              "b": {
+                "fingerprint": "4e5b72f57dfa380f117140ce805cf1f2988d31630873e91b85d5c28d968fca77",
+                "path": "WORK/pptx-tasks/revision-review/lumeo/app/eval_fixtures/pptx/approved-after.pptx"
+              },
+              "changes": [],
+              "content": {
+                "changes": [],
+                "compared": "slides by slide id; per shape (by id): text, tables, list markers, run formatting, position and size, stacking of overlapping shapes; speaker notes. Not compared: charts, pictures, paragraph alignment and indentation, animations, transitions",
+                "not_shown": [],
+                "same_content": true,
+                "slides_after": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Account coverage"
+                  }
+                ],
+                "slides_before": [
+                  {
+                    "slide": "s1",
+                    "slide_id": 256,
+                    "title": "Account coverage"
+                  }
+                ]
+              },
+              "identical": true
+            },
+            "exit": 0,
+            "status": "ran"
+          },
+          {
+            "exit": 0,
+            "python": true,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 6,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "4b9ce7d969c3dcf53bc0a2b36d52e63a8f8266eaec35b9f90fb97f6b7cdafb8b",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "section-aware-slide-lifecycle": {
+    "lumeo": {
+      "grade": {
+        "checks": 74,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "7fb96ccbc074e8f4a41385eb2dd2695a6dc58ee4eae1a4e771137e9bd2b2377f",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "paragraph_added": [
+                    "s5/shape:3/p2 Currency rates are held at the September planning baseline."
+                  ],
+                  "section": [
+                    "s2 Close -> Review"
+                  ],
+                  "slide": [
+                    "s3 Superseded risk assessment -> removed"
+                  ],
+                  "slide_added": [
+                    "s5 copy_of=s1 part=ppt/slides/slide4.xml"
+                  ],
+                  "slide_moved": [
+                    "s3 s3 -> s2"
+                  ],
+                  "text": [
+                    "s5/shape:2/p1 Northstar leadership review -> Appendix: planning assumptions",
+                    "s5/shape:3/p1 September operating update -> Forecast uses signed contracts and qualified pipeline."
+                  ]
+                },
+                "shifted": [
+                  "slide_position s4 s4 -> s3",
+                  "slide_position s5 s5 -> s4",
+                  "slide_position s2 s2 -> s3"
+                ],
+                "side_effects": [
+                  "slide_removed custom show 'Leadership briefing' s3 -> removed",
+                  "slide_removed section 'Review' s3 -> removed",
+                  "part_removed ppt/notesSlides/notesSlide2.xml ppt/notesSlides/notesSlide2.xml -> removed",
+                  "parts_shared s5 ppt/slideLayouts/slideLayout6.xml",
+                  "section s5 Close"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/section-aware-slide-lifecycle/lumeo/app/evals/section-aware-slide-lifecycle/output.pptx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 74,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "4d9f334ccc054e9d59ccfecf91180051c880717eac81ec03d1ffd13a6058c0a4",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "template-format-audit": {
+    "lumeo": {
+      "grade": {
+        "checks": 2,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "aece7597a0c51ec8fcf03513db04ab3efc8c6f0784f70bb7d1549d722c01338c",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "format": "s1",
+              "shapes": [
+                {
+                  "fill": {
+                    "from": "no fill is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "id": 2,
+                  "kind": "shape",
+                  "line": {
+                    "from": "no outline is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Title 1",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "master:1 titleStyle (level 1)"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "rgb": "2E5B9A",
+                        "via": "tx1 -> accent3 (the slide's color map override)"
+                      },
+                      "color_rgb": "2E5B9A",
+                      "font": "Aptos Display",
+                      "from": {
+                        "color_rgb": "master:1 titleStyle (level 1)",
+                        "font": "master:1 titleStyle (level 1); +mj-lt: the theme's major latin font",
+                        "size_pt": "master:1 titleStyle (level 1)"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s1/shape:2/p1",
+                      "size_pt": 44.0,
+                      "space_before": {
+                        "from": "master:1 titleStyle (level 1)",
+                        "percent": 0.0
+                      },
+                      "text": "Account priorities"
+                    }
+                  ],
+                  "placeholder": "title",
+                  "shape": "s1/shape:2",
+                  "text_fit": {
+                    "font_scale_percent": 100.0,
+                    "from": "master:1/shape:2",
+                    "line_spacing_reduction_percent": 0.0,
+                    "mode": "shrink"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "no fill is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "id": 3,
+                  "kind": "shape",
+                  "line": {
+                    "from": "no outline is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Priorities",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": "2E5B9A",
+                        "font": "Aptos Display",
+                        "from": {
+                          "color_rgb": "follows the text",
+                          "font": "layout:Title and Content/shape:3 list style (level 1); +mj-lt: the theme's major latin font",
+                          "kind": "layout:Title and Content/shape:3 list style (level 1)",
+                          "size_pt": "85% of the text size (layout:Title and Content/shape:3 list style (level 1))"
+                        },
+                        "kind": "character",
+                        "marker": "\u2022",
+                        "size_pt": 18.7
+                      },
+                      "color": {
+                        "rgb": "2E5B9A",
+                        "via": "tx1 -> accent3 (the slide's color map override)"
+                      },
+                      "color_rgb": "2E5B9A",
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "layout:Title and Content/shape:3 list style (level 1)",
+                        "font": "layout:Title and Content/shape:3 list style (level 1); +mn-lt: the theme's minor latin font",
+                        "size_pt": "layout:Title and Content/shape:3 list style (level 1)"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s1/shape:3/p1",
+                      "size_pt": 22.0,
+                      "space_before": {
+                        "from": "master:1 bodyStyle (level 1)",
+                        "percent": 20.0
+                      },
+                      "text": "Confirm renewal owners."
+                    },
+                    {
+                      "bullet": {
+                        "color_rgb": "7A2455",
+                        "font": "Aptos",
+                        "from": {
+                          "color_rgb": "follows the text",
+                          "font": "follows the text (layout:Title and Content/shape:3 list style (level 2))",
+                          "kind": "layout:Title and Content/shape:3 list style (level 2)",
+                          "size_pt": "layout:Title and Content/shape:3 list style (level 2)"
+                        },
+                        "kind": "numbered",
+                        "label": "3.",
+                        "marker": "3.",
+                        "scheme": "arabicPeriod",
+                        "size_pt": 16.0,
+                        "start_at": 3
+                      },
+                      "color_rgb": "7A2455",
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "the run",
+                        "font": "layout:Title and Content/shape:3 list style (level 2)",
+                        "size_pt": "layout:Title and Content/shape:3 list style (level 2)"
+                      },
+                      "level": 2,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s1/shape:3/p2",
+                      "size_pt": 18.0,
+                      "space_before": {
+                        "from": "master:1 bodyStyle (level 2)",
+                        "percent": 20.0
+                      },
+                      "text": "Publish account plans."
+                    },
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "layout:Title and Content/shape:3 list style (level 3)"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "rgb": "2F6F52",
+                        "via": "accent1 -> accent2 (the slide's color map override)"
+                      },
+                      "color_rgb": "2F6F52",
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "layout:Title and Content/shape:3 list style (level 3)",
+                        "font": "layout:Title and Content/shape:3 list style (level 3)",
+                        "size_pt": "layout:Title and Content/shape:3 list style (level 3)"
+                      },
+                      "level": 3,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s1/shape:3/p3",
+                      "size_pt": 18.0,
+                      "space_before": {
+                        "from": "master:1 bodyStyle (level 3)",
+                        "percent": 20.0
+                      },
+                      "text": "Review with the sponsor."
+                    }
+                  ],
+                  "placeholder": "obj",
+                  "shape": "s1/shape:3",
+                  "text_fit": {
+                    "font_scale_percent": 100.0,
+                    "from": "master:1/shape:3",
+                    "line_spacing_reduction_percent": 0.0,
+                    "mode": "shrink"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "id": 4,
+                  "kind": "shape",
+                  "line": {
+                    "from": "no outline is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Template annotation",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "rgb": null,
+                        "via": "system windowText",
+                        "why": "windowText is a system color: it depends on the viewer's settings"
+                      },
+                      "color_rgb": null,
+                      "font": null,
+                      "from": {
+                        "color_rgb": "the run",
+                        "font": "the run; +mj-cs: the theme names no major complex script font",
+                        "size_pt": "the run"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s1/shape:4/p1",
+                      "size_pt": 16.0,
+                      "text": "Confirm the regional font before rollout."
+                    }
+                  ],
+                  "shape": "s1/shape:4",
+                  "text_fit": {
+                    "from": "the shape",
+                    "mode": "resize"
+                  }
+                }
+              ],
+              "total": 3
+            },
+            "exit": 0,
+            "status": "ran"
+          },
+          {
+            "cli": {
+              "format": "s2",
+              "shapes": [
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "id": 2,
+                  "kind": "shape",
+                  "line": {
+                    "from": "no outline is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Heading",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "rgb": "2E5B9A",
+                        "via": "tx1 -> accent3 (the slide's color map override)"
+                      },
+                      "color_rgb": "2E5B9A",
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "master:1 otherStyle (level 1)",
+                        "font": "the run",
+                        "size_pt": "the run"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s2/shape:2/p1",
+                      "size_pt": 30.0,
+                      "text": "Brand color review"
+                    }
+                  ],
+                  "shape": "s2/shape:2",
+                  "text_fit": {
+                    "from": "the shape",
+                    "mode": "resize"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": "2F6F52",
+                    "type": "solid",
+                    "via": "accent1 -> accent2 (the slide's color map override)"
+                  },
+                  "id": 3,
+                  "kind": "shape",
+                  "line": {
+                    "from": "the shape",
+                    "rgb": "203040",
+                    "type": "solid",
+                    "width_from": "the theme's line style 1",
+                    "width_pt": 0.75
+                  },
+                  "name": "Rollout banner",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "last_rgb": "FFFFFF",
+                        "rgb": null,
+                        "via": "lt1 = system window",
+                        "why": "the theme's lt1 is the system color window, which depends on the viewer's settings"
+                      },
+                      "color_rgb": null,
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "the shape style's font reference",
+                        "font": "the shape style's font reference; +mn-lt: the theme's minor latin font",
+                        "size_pt": "master:1 otherStyle (level 1)"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s2/shape:3/p1",
+                      "size_pt": 18.0,
+                      "text": ""
+                    }
+                  ],
+                  "shape": "s2/shape:3",
+                  "text_fit": {
+                    "from": "not set in the file (PowerPoint does not autofit)",
+                    "mode": "none"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "id": 4,
+                  "kind": "shape",
+                  "line": {
+                    "from": "no outline is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Rollout banner label",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "rgb": "2E5B9A",
+                        "via": "tx1 -> accent3 (the slide's color map override)"
+                      },
+                      "color_rgb": "2E5B9A",
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "master:1 otherStyle (level 1)",
+                        "font": "the run",
+                        "size_pt": "the run"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s2/shape:4/p1",
+                      "size_pt": 18.0,
+                      "text": "Rollout banner"
+                    }
+                  ],
+                  "shape": "s2/shape:4",
+                  "text_fit": {
+                    "from": "the shape",
+                    "mode": "resize"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": "E5EDF0",
+                    "type": "solid"
+                  },
+                  "id": 5,
+                  "kind": "shape",
+                  "line": {
+                    "from": "the shape",
+                    "rgb": "7A2455",
+                    "type": "solid",
+                    "via": "accent3 -> accent4 (the slide's color map override)",
+                    "width_from": "the theme's line style 1",
+                    "width_pt": 0.75
+                  },
+                  "name": "Reference panel",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "last_rgb": "FFFFFF",
+                        "rgb": null,
+                        "via": "lt1 = system window",
+                        "why": "the theme's lt1 is the system color window, which depends on the viewer's settings"
+                      },
+                      "color_rgb": null,
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "the shape style's font reference",
+                        "font": "the shape style's font reference; +mn-lt: the theme's minor latin font",
+                        "size_pt": "master:1 otherStyle (level 1)"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s2/shape:5/p1",
+                      "size_pt": 18.0,
+                      "text": ""
+                    }
+                  ],
+                  "shape": "s2/shape:5",
+                  "text_fit": {
+                    "from": "not set in the file (PowerPoint does not autofit)",
+                    "mode": "none"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "id": 6,
+                  "kind": "shape",
+                  "line": {
+                    "from": "no outline is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Reference panel label",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "rgb": "2E5B9A",
+                        "via": "tx1 -> accent3 (the slide's color map override)"
+                      },
+                      "color_rgb": "2E5B9A",
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "master:1 otherStyle (level 1)",
+                        "font": "the run",
+                        "size_pt": "the run"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s2/shape:6/p1",
+                      "size_pt": 18.0,
+                      "text": "Reference panel"
+                    }
+                  ],
+                  "shape": "s2/shape:6",
+                  "text_fit": {
+                    "from": "the shape",
+                    "mode": "resize"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": null,
+                    "stops": [
+                      {
+                        "position_percent": 0.0,
+                        "rgb": "2F6F52"
+                      },
+                      {
+                        "position_percent": 100.0,
+                        "rgb": "E5EDF0"
+                      }
+                    ],
+                    "type": "gradient",
+                    "why": "a gradient has no single color"
+                  },
+                  "id": 7,
+                  "kind": "shape",
+                  "line": {
+                    "from": "the shape",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Review highlight",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "last_rgb": "FFFFFF",
+                        "rgb": null,
+                        "via": "lt1 = system window",
+                        "why": "the theme's lt1 is the system color window, which depends on the viewer's settings"
+                      },
+                      "color_rgb": null,
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "the shape style's font reference",
+                        "font": "the shape style's font reference; +mn-lt: the theme's minor latin font",
+                        "size_pt": "master:1 otherStyle (level 1)"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s2/shape:7/p1",
+                      "size_pt": 18.0,
+                      "text": ""
+                    }
+                  ],
+                  "shape": "s2/shape:7",
+                  "text_fit": {
+                    "from": "not set in the file (PowerPoint does not autofit)",
+                    "mode": "none"
+                  }
+                },
+                {
+                  "fill": {
+                    "from": "the shape",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "id": 8,
+                  "kind": "shape",
+                  "line": {
+                    "from": "no outline is set",
+                    "rgb": null,
+                    "type": "none"
+                  },
+                  "name": "Review highlight label",
+                  "paragraphs": [
+                    {
+                      "bullet": {
+                        "color_rgb": null,
+                        "font": null,
+                        "from": {
+                          "kind": "no list style sets a marker"
+                        },
+                        "kind": "none",
+                        "marker": null,
+                        "size_pt": null
+                      },
+                      "color": {
+                        "rgb": "2E5B9A",
+                        "via": "tx1 -> accent3 (the slide's color map override)"
+                      },
+                      "color_rgb": "2E5B9A",
+                      "font": "Aptos",
+                      "from": {
+                        "color_rgb": "master:1 otherStyle (level 1)",
+                        "font": "the run",
+                        "size_pt": "the run"
+                      },
+                      "level": 1,
+                      "line_spacing": {
+                        "from": "default (single)",
+                        "percent": 100.0
+                      },
+                      "p": "s2/shape:8/p1",
+                      "size_pt": 18.0,
+                      "text": "Review highlight"
+                    }
+                  ],
+                  "shape": "s2/shape:8",
+                  "text_fit": {
+                    "from": "the shape",
+                    "mode": "resize"
+                  }
+                }
+              ],
+              "total": 7
+            },
+            "exit": 0,
+            "status": "ran"
+          },
+          {
+            "exit": 0,
+            "python": true,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 2,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "889cc2193307dae2978525acf5d4452b3d3f61903dee5b5880a1f2249dd22cd5",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "whole-deck-append-template-dedup": {
+    "lumeo": {
+      "grade": {
+        "checks": 138,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "a5ff947a61b219b3691b28de044ce76bcad45d2f2e02eb121d17fb181fb626d0",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "slide_imported": [
+                    "s4 appearance=source_template from=WORK/pptx-tasks/whole-deck-append-template-dedup/lumeo/app/eval_fixtures/pptx/template_beta.pptx s1 layout=Title Slide part=ppt/slides/slide4.xml slide_id=259 title=Beta Overview",
+                    "s5 appearance=source_template from=WORK/pptx-tasks/whole-deck-append-template-dedup/lumeo/app/eval_fixtures/pptx/template_beta.pptx s2 layout=Title and Content part=ppt/slides/slide5.xml slide_id=260 title=Beta Content",
+                    "s6 appearance=source_template from=WORK/pptx-tasks/whole-deck-append-template-dedup/lumeo/app/eval_fixtures/pptx/template_beta.pptx s3 layout=Beta Special part=ppt/slides/slide6.xml parts_added=ppt/charts/chart1.xml,ppt/embeddings/Microsoft_Excel_Sheet1.xlsx slide_id=261 title=Beta Chart",
+                    "s7 appearance=source_template from=WORK/pptx-tasks/whole-deck-append-template-dedup/lumeo/app/eval_fixtures/pptx/template_beta.pptx s4 layout=Blank part=ppt/slides/slide7.xml parts_added=ppt/media/image2.png slide_id=262"
+                  ]
+                },
+                "side_effects": [
+                  "slide_master_added ppt/slideMasters/slideMaster2.xml from=ppt/slideMasters/slideMaster1.xml parts=ppt/slideMasters/slideMaster2.xml,ppt/theme/theme2.xml",
+                  "slide_layout_added ppt/slideLayouts/slideLayout12.xml from=ppt/slideLayouts/slideLayout1.xml master=ppt/slideMasters/slideMaster2.xml name=Title Slide",
+                  "slide_layout_added ppt/slideLayouts/slideLayout13.xml from=ppt/slideLayouts/slideLayout2.xml master=ppt/slideMasters/slideMaster2.xml name=Title and Content",
+                  "slide_layout_added ppt/slideLayouts/slideLayout14.xml from=ppt/slideLayouts/slideLayout6.xml master=ppt/slideMasters/slideMaster2.xml name=Beta Special",
+                  "slide_layout_added ppt/slideLayouts/slideLayout15.xml from=ppt/slideLayouts/slideLayout7.xml master=ppt/slideMasters/slideMaster2.xml name=Blank"
+                ]
+              },
+              "saved": "WORK/pptx-tasks/whole-deck-append-template-dedup/lumeo/app/evals/whole-deck-append-template-dedup/combined-deck.pptx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 138,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "253e9c6e8907e6f4572ba489d860033dcec237ff1df692710c687c7910421425",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  }
+}

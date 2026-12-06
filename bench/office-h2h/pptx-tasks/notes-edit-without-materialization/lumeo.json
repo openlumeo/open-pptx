@@ -1,0 +1,9 @@
+{
+  "ops": [
+    {
+      "op": "set_notes",
+      "slide": "Internal review",
+      "text": "Internal review: NORTHSTAR internal review only"
+    }
+  ]
+}

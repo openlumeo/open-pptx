@@ -1,0 +1,1355 @@
+{
+  "decks": {
+    "appearance-preserving-slide-handoff--leadership-review.pptx": {
+      "ahead": "lumeo",
+      "bytes": 40429,
+      "est_tokens": {
+        "lumeo": 328,
+        "paper": 14606,
+        "paper_compact": 6515,
+        "paper_script": 66
+      },
+      "lumeo": {
+        "detail_chars": 895,
+        "detail_facts": true,
+        "find": {
+          "chars": 163,
+          "command": "lumeo-office find appearance-preserving-slide-handoff--leadership-review.pptx Maintain the approved",
+          "exit": 0
+        },
+        "find_at": [
+          "s2/shape:3/p1"
+        ],
+        "locate_chars": 415,
+        "locate_facts": true,
+        "outline": {
+          "chars": 252,
+          "command": "lumeo-office outline appearance-preserving-slide-handoff--leadership-review.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 895,
+          "command": "lumeo-office read appearance-preserving-slide-handoff--leadership-review.pptx s2",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 20253,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 20253,
+        "detail_compact_chars": 9185,
+        "detail_facts": true,
+        "locate": {
+          "chars": 38170,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 38170,
+        "locate_compact_chars": 16875,
+        "locate_facts": true,
+        "script": {
+          "chars": 266,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Maintain the approved",
+      "shape_id": 3,
+      "slide": 2
+    },
+    "charts60.pptx": {
+      "ahead": "lumeo",
+      "bytes": 258689,
+      "est_tokens": {
+        "lumeo": 1367,
+        "paper": 250170,
+        "paper_compact": 112723,
+        "paper_script": 1292
+      },
+      "lumeo": {
+        "detail_chars": 868,
+        "detail_facts": true,
+        "find": {
+          "chars": 179,
+          "command": "lumeo-office find charts60.pptx Kestrel ledger checkpoint",
+          "exit": 0
+        },
+        "find_at": [
+          "s42/shape:9/p1"
+        ],
+        "locate_chars": 4601,
+        "locate_facts": true,
+        "outline": {
+          "chars": 4422,
+          "command": "lumeo-office outline charts60.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 868,
+          "command": "lumeo-office read charts60.pptx s42",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 28878,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 28878,
+        "detail_compact_chars": 12964,
+        "detail_facts": true,
+        "locate": {
+          "chars": 971803,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 971803,
+        "locate_compact_chars": 437928,
+        "locate_facts": true,
+        "script": {
+          "chars": 5166,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Kestrel ledger checkpoint",
+      "shape_id": 9,
+      "slide": 42
+    },
+    "cross-deck-slide-import--eval_fixture_pair_destination.pptx": {
+      "ahead": "lumeo",
+      "bytes": 43652,
+      "est_tokens": {
+        "lumeo": 374,
+        "paper": 34472,
+        "paper_compact": 14987,
+        "paper_script": 163
+      },
+      "lumeo": {
+        "detail_chars": 674,
+        "detail_facts": true,
+        "find": {
+          "chars": 155,
+          "command": "lumeo-office find cross-deck-slide-import--eval_fixture_pair_destination.pptx Confirm the planning",
+          "exit": 0
+        },
+        "find_at": [
+          "s5/shape:3/p1"
+        ],
+        "locate_chars": 823,
+        "locate_facts": true,
+        "outline": {
+          "chars": 668,
+          "command": "lumeo-office outline cross-deck-slide-import--eval_fixture_pair_destination.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 674,
+          "command": "lumeo-office read cross-deck-slide-import--eval_fixture_pair_destination.pptx s5",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 18868,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 18868,
+        "detail_compact_chars": 8454,
+        "detail_facts": true,
+        "locate": {
+          "chars": 119019,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 119019,
+        "locate_compact_chars": 51493,
+        "locate_facts": true,
+        "script": {
+          "chars": 652,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Confirm the planning",
+      "shape_id": 3,
+      "slide": 5
+    },
+    "cross-deck-slide-import--eval_fixture_pair_source.pptx": {
+      "ahead": "lumeo",
+      "bytes": 42210,
+      "est_tokens": {
+        "lumeo": 370,
+        "paper": 14425,
+        "paper_compact": 6458,
+        "paper_script": 47
+      },
+      "lumeo": {
+        "detail_chars": 1153,
+        "detail_facts": true,
+        "find": {
+          "chars": 135,
+          "command": "lumeo-office find cross-deck-slide-import--eval_fixture_pair_source.pptx Partner growth plan",
+          "exit": 0
+        },
+        "find_at": [
+          "s1/shape:2/p1"
+        ],
+        "locate_chars": 328,
+        "locate_facts": true,
+        "outline": {
+          "chars": 193,
+          "command": "lumeo-office outline cross-deck-slide-import--eval_fixture_pair_source.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1153,
+          "command": "lumeo-office read cross-deck-slide-import--eval_fixture_pair_source.pptx s1",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 28850,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 28850,
+        "detail_compact_chars": 12917,
+        "detail_facts": true,
+        "locate": {
+          "chars": 28850,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 28850,
+        "locate_compact_chars": 12917,
+        "locate_facts": true,
+        "script": {
+          "chars": 187,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Partner growth plan",
+      "shape_id": 2,
+      "slide": 1
+    },
+    "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx": {
+      "ahead": "lumeo",
+      "bytes": 33459,
+      "est_tokens": {
+        "lumeo": 469,
+        "paper": 84865,
+        "paper_compact": 35761,
+        "paper_script": 316
+      },
+      "lumeo": {
+        "detail_chars": 1131,
+        "detail_facts": true,
+        "find": {
+          "chars": 172,
+          "command": "lumeo-office find freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx Reading must not",
+          "exit": 0
+        },
+        "find_at": [
+          "s6/shape:3/p1"
+        ],
+        "locate_chars": 746,
+        "locate_facts": true,
+        "outline": {
+          "chars": 574,
+          "command": "lumeo-office outline freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1131,
+          "command": "lumeo-office read freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx s6",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 35469,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 35469,
+        "detail_compact_chars": 15368,
+        "detail_facts": true,
+        "locate": {
+          "chars": 303990,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 303990,
+        "locate_compact_chars": 127676,
+        "locate_facts": true,
+        "script": {
+          "chars": 1266,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Reading must not",
+      "shape_id": 3,
+      "slide": 6
+    },
+    "group-aware-shape-targeting--eval_fixture_01_perception.pptx": {
+      "ahead": "lumeo",
+      "bytes": 93995,
+      "est_tokens": {
+        "lumeo": 522,
+        "paper": 9020,
+        "paper_compact": 3893,
+        "paper_script": 321
+      },
+      "lumeo": {
+        "detail_chars": 1285,
+        "detail_facts": true,
+        "find": {
+          "chars": 193,
+          "command": "lumeo-office find group-aware-shape-targeting--eval_fixture_01_perception.pptx Names are convenient",
+          "exit": 0
+        },
+        "find_at": [
+          "s5/shape:1/p1"
+        ],
+        "locate_chars": 804,
+        "locate_facts": true,
+        "outline": {
+          "chars": 611,
+          "command": "lumeo-office outline group-aware-shape-targeting--eval_fixture_01_perception.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1285,
+          "command": "lumeo-office read group-aware-shape-targeting--eval_fixture_01_perception.pptx s5",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 36080,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 36080,
+        "detail_compact_chars": 15573,
+        "detail_facts": true,
+        "locate": {
+          "chars": 0,
+          "exit": 1,
+          "stderr_tail": "x/inspect.py\", line 1537, in _layout_placeholder\n    raise UnsupportedStructureError(\n    ...<3 lines>...\n    )\npptx.errors.UnsupportedStructureError: slide placeholder idx 77 (type SUBTITLE) has no layout placeholder with the same idx; PowerPoint placeholder inheritance requires an exact idx match\n"
+        },
+        "locate_chars": 0,
+        "locate_compact_chars": -1,
+        "locate_facts": false,
+        "script": {
+          "chars": 1283,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Names are convenient",
+      "shape_id": 1,
+      "slide": 5
+    },
+    "isolate-shared-image-replacement--eval_fixture_03_objects.pptx": {
+      "ahead": "lumeo",
+      "bytes": 74078,
+      "est_tokens": {
+        "lumeo": 433,
+        "paper": 75918,
+        "paper_compact": 33986,
+        "paper_script": 324
+      },
+      "lumeo": {
+        "detail_chars": 869,
+        "detail_facts": true,
+        "find": {
+          "chars": 107,
+          "command": "lumeo-office find isolate-shared-image-replacement--eval_fixture_03_objects.pptx Regional partner overview",
+          "exit": 0
+        },
+        "find_at": [
+          "s7/shape:3/p1"
+        ],
+        "locate_chars": 863,
+        "locate_facts": true,
+        "outline": {
+          "chars": 756,
+          "command": "lumeo-office outline isolate-shared-image-replacement--eval_fixture_03_objects.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 869,
+          "command": "lumeo-office read isolate-shared-image-replacement--eval_fixture_03_objects.pptx s7",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 14110,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 14110,
+        "detail_compact_chars": 6493,
+        "detail_facts": true,
+        "locate": {
+          "chars": 289564,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 289564,
+        "locate_compact_chars": 129453,
+        "locate_facts": true,
+        "script": {
+          "chars": 1296,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Regional partner overview",
+      "shape_id": 3,
+      "slide": 7
+    },
+    "media40.pptx": {
+      "ahead": "lumeo",
+      "bytes": 31562994,
+      "est_tokens": {
+        "lumeo": 988,
+        "paper": 163653,
+        "paper_compact": 72950,
+        "paper_script": 852
+      },
+      "lumeo": {
+        "detail_chars": 838,
+        "detail_facts": true,
+        "find": {
+          "chars": 163,
+          "command": "lumeo-office find media40.pptx Kestrel ledger checkpoint",
+          "exit": 0
+        },
+        "find_at": [
+          "s28/shape:9/p1"
+        ],
+        "locate_chars": 3115,
+        "locate_facts": true,
+        "outline": {
+          "chars": 2952,
+          "command": "lumeo-office outline media40.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 838,
+          "command": "lumeo-office read media40.pptx s28",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 28204,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 28204,
+        "detail_compact_chars": 12568,
+        "detail_facts": true,
+        "locate": {
+          "chars": 626409,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 626409,
+        "locate_compact_chars": 279234,
+        "locate_facts": true,
+        "script": {
+          "chars": 3406,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Kestrel ledger checkpoint",
+      "shape_id": 9,
+      "slide": 28
+    },
+    "mixed120.pptx": {
+      "ahead": "lumeo",
+      "bytes": 256115,
+      "est_tokens": {
+        "lumeo": 2133,
+        "paper": 1818440,
+        "paper_compact": 827954,
+        "paper_script": 5742
+      },
+      "lumeo": {
+        "detail_chars": 1398,
+        "detail_facts": true,
+        "find": {
+          "chars": 163,
+          "command": "lumeo-office find mixed120.pptx Kestrel ledger checkpoint",
+          "exit": 0
+        },
+        "find_at": [
+          "s87/shape:9/p1"
+        ],
+        "locate_chars": 7135,
+        "locate_facts": true,
+        "outline": {
+          "chars": 6972,
+          "command": "lumeo-office outline mixed120.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1398,
+          "command": "lumeo-office read mixed120.pptx s87",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 52410,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 52410,
+        "detail_compact_chars": 22816,
+        "detail_facts": true,
+        "locate": {
+          "chars": 7221350,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 7221350,
+        "locate_compact_chars": 3289002,
+        "locate_facts": true,
+        "script": {
+          "chars": 22968,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Kestrel ledger checkpoint",
+      "shape_id": 9,
+      "slide": 87
+    },
+    "pptx--appearance-preserving-slide-handoff--partner-launch.pptx": {
+      "ahead": "lumeo",
+      "bytes": 36834,
+      "est_tokens": {
+        "lumeo": 349,
+        "paper": 18773,
+        "paper_compact": 8380,
+        "paper_script": 53
+      },
+      "lumeo": {
+        "detail_chars": 1056,
+        "detail_facts": true,
+        "find": {
+          "chars": 150,
+          "command": "lumeo-office find pptx--appearance-preserving-slide-handoff--partner-launch.pptx Partner launch readiness",
+          "exit": 0
+        },
+        "find_at": [
+          "s1/shape:2/p1"
+        ],
+        "locate_chars": 340,
+        "locate_facts": true,
+        "outline": {
+          "chars": 190,
+          "command": "lumeo-office outline pptx--appearance-preserving-slide-handoff--partner-launch.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1056,
+          "command": "lumeo-office read pptx--appearance-preserving-slide-handoff--partner-launch.pptx s1",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 37546,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 37546,
+        "detail_compact_chars": 16761,
+        "detail_facts": true,
+        "locate": {
+          "chars": 37546,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 37546,
+        "locate_compact_chars": 16761,
+        "locate_facts": true,
+        "script": {
+          "chars": 211,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Partner launch readiness",
+      "shape_id": 2,
+      "slide": 1
+    },
+    "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx": {
+      "ahead": "lumeo",
+      "bytes": 128327,
+      "est_tokens": {
+        "lumeo": 573,
+        "paper": 77984,
+        "paper_compact": 34820,
+        "paper_script": 297
+      },
+      "lumeo": {
+        "detail_chars": 1394,
+        "detail_facts": true,
+        "find": {
+          "chars": 210,
+          "command": "lumeo-office find pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx Unsupported charts and",
+          "exit": 0
+        },
+        "find_at": [
+          "s6/shape:1/p1"
+        ],
+        "locate_chars": 897,
+        "locate_facts": true,
+        "outline": {
+          "chars": 687,
+          "command": "lumeo-office outline pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1394,
+          "command": "lumeo-office read pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx s6",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 35612,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 35612,
+        "detail_compact_chars": 15607,
+        "detail_facts": true,
+        "locate": {
+          "chars": 276324,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 276324,
+        "locate_compact_chars": 123673,
+        "locate_facts": true,
+        "script": {
+          "chars": 1188,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Unsupported charts and",
+      "shape_id": 1,
+      "slide": 6
+    },
+    "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx": {
+      "ahead": "lumeo",
+      "bytes": 235133,
+      "est_tokens": {
+        "lumeo": 556,
+        "paper": 50279,
+        "paper_compact": 21534,
+        "paper_script": 277
+      },
+      "lumeo": {
+        "detail_chars": 964,
+        "detail_facts": true,
+        "find": {
+          "chars": 209,
+          "command": "lumeo-office find pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx Sections and custom",
+          "exit": 0
+        },
+        "find_at": [
+          "s6/shape:1/p1"
+        ],
+        "locate_chars": 1261,
+        "locate_facts": true,
+        "outline": {
+          "chars": 1052,
+          "command": "lumeo-office outline pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 964,
+          "command": "lumeo-office read pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx s6",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 26625,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 26625,
+        "detail_compact_chars": 11656,
+        "detail_facts": true,
+        "locate": {
+          "chars": 174490,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 174490,
+        "locate_compact_chars": 74481,
+        "locate_facts": true,
+        "script": {
+          "chars": 1107,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Sections and custom",
+      "shape_id": 1,
+      "slide": 6
+    },
+    "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx": {
+      "ahead": "lumeo",
+      "bytes": 94073,
+      "est_tokens": {
+        "lumeo": 518,
+        "paper": 9020,
+        "paper_compact": 3893,
+        "paper_script": 321
+      },
+      "lumeo": {
+        "detail_chars": 1285,
+        "detail_facts": true,
+        "find": {
+          "chars": 193,
+          "command": "lumeo-office find pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx Names are convenient",
+          "exit": 0
+        },
+        "find_at": [
+          "s5/shape:1/p1"
+        ],
+        "locate_chars": 789,
+        "locate_facts": true,
+        "outline": {
+          "chars": 596,
+          "command": "lumeo-office outline pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1285,
+          "command": "lumeo-office read pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx s5",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 36081,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 36081,
+        "detail_compact_chars": 15574,
+        "detail_facts": true,
+        "locate": {
+          "chars": 0,
+          "exit": 1,
+          "stderr_tail": "x/inspect.py\", line 1537, in _layout_placeholder\n    raise UnsupportedStructureError(\n    ...<3 lines>...\n    )\npptx.errors.UnsupportedStructureError: slide placeholder idx 77 (type SUBTITLE) has no layout placeholder with the same idx; PowerPoint placeholder inheritance requires an exact idx match\n"
+        },
+        "locate_chars": 0,
+        "locate_compact_chars": -1,
+        "locate_facts": false,
+        "script": {
+          "chars": 1283,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Names are convenient",
+      "shape_id": 1,
+      "slide": 5
+    },
+    "pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx": {
+      "ahead": "lumeo",
+      "bytes": 33538,
+      "est_tokens": {
+        "lumeo": 293,
+        "paper": 61507,
+        "paper_compact": 28903,
+        "paper_script": 69
+      },
+      "lumeo": {
+        "detail_chars": 834,
+        "detail_facts": true,
+        "find": {
+          "chars": 161,
+          "command": "lumeo-office find pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx Rolling regional forecast",
+          "exit": 0
+        },
+        "find_at": [
+          "s1/shape:3/r1/c1/p1"
+        ],
+        "locate_chars": 338,
+        "locate_facts": true,
+        "outline": {
+          "chars": 177,
+          "command": "lumeo-office outline pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 834,
+          "command": "lumeo-office read pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx s1",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 123014,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 123014,
+        "detail_compact_chars": 57806,
+        "detail_facts": true,
+        "locate": {
+          "chars": 123014,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 123014,
+        "locate_compact_chars": 57806,
+        "locate_facts": true,
+        "script": {
+          "chars": 277,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Rolling regional forecast",
+      "shape_id": 3,
+      "slide": 1
+    },
+    "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx": {
+      "ahead": "lumeo",
+      "bytes": 128331,
+      "est_tokens": {
+        "lumeo": 573,
+        "paper": 77960,
+        "paper_compact": 34796,
+        "paper_script": 286
+      },
+      "lumeo": {
+        "detail_chars": 1394,
+        "detail_facts": true,
+        "find": {
+          "chars": 210,
+          "command": "lumeo-office find pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx Unsupported charts and",
+          "exit": 0
+        },
+        "find_at": [
+          "s6/shape:1/p1"
+        ],
+        "locate_chars": 897,
+        "locate_facts": true,
+        "outline": {
+          "chars": 687,
+          "command": "lumeo-office outline pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1394,
+          "command": "lumeo-office read pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx s6",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 35608,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 35608,
+        "detail_compact_chars": 15603,
+        "detail_facts": true,
+        "locate": {
+          "chars": 276234,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 276234,
+        "locate_compact_chars": 123583,
+        "locate_facts": true,
+        "script": {
+          "chars": 1145,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Unsupported charts and",
+      "shape_id": 1,
+      "slide": 6
+    },
+    "pptx--revision-review--brand-after.pptx": {
+      "ahead": "lumeo",
+      "bytes": 28442,
+      "est_tokens": {
+        "lumeo": 289,
+        "paper": 15504,
+        "paper_compact": 6730,
+        "paper_script": 30
+      },
+      "lumeo": {
+        "detail_chars": 874,
+        "detail_facts": true,
+        "find": {
+          "chars": 138,
+          "command": "lumeo-office find pptx--revision-review--brand-after.pptx Confirm account owners.",
+          "exit": 0
+        },
+        "find_at": [
+          "s1/shape:3/p1"
+        ],
+        "locate_chars": 281,
+        "locate_facts": true,
+        "outline": {
+          "chars": 143,
+          "command": "lumeo-office outline pptx--revision-review--brand-after.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 874,
+          "command": "lumeo-office read pptx--revision-review--brand-after.pptx s1",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 31009,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 31009,
+        "detail_compact_chars": 13460,
+        "detail_facts": true,
+        "locate": {
+          "chars": 31009,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 31009,
+        "locate_compact_chars": 13460,
+        "locate_facts": true,
+        "script": {
+          "chars": 121,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Confirm account owners.",
+      "shape_id": 3,
+      "slide": 1
+    },
+    "pptx--revision-review--brand-before.pptx": {
+      "ahead": "lumeo",
+      "bytes": 28437,
+      "est_tokens": {
+        "lumeo": 289,
+        "paper": 15505,
+        "paper_compact": 6730,
+        "paper_script": 30
+      },
+      "lumeo": {
+        "detail_chars": 874,
+        "detail_facts": true,
+        "find": {
+          "chars": 138,
+          "command": "lumeo-office find pptx--revision-review--brand-before.pptx Confirm account owners.",
+          "exit": 0
+        },
+        "find_at": [
+          "s1/shape:3/p1"
+        ],
+        "locate_chars": 281,
+        "locate_facts": true,
+        "outline": {
+          "chars": 143,
+          "command": "lumeo-office outline pptx--revision-review--brand-before.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 874,
+          "command": "lumeo-office read pptx--revision-review--brand-before.pptx s1",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 31010,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 31010,
+        "detail_compact_chars": 13461,
+        "detail_facts": true,
+        "locate": {
+          "chars": 31010,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 31010,
+        "locate_compact_chars": 13461,
+        "locate_facts": true,
+        "script": {
+          "chars": 121,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Confirm account owners.",
+      "shape_id": 3,
+      "slide": 1
+    },
+    "pptx--revision-review--handoff-after.pptx": {
+      "bytes": 28379,
+      "skipped": "no unique 3-word phrase"
+    },
+    "pptx--revision-review--handoff-before.pptx": {
+      "bytes": 28364,
+      "skipped": "no unique 3-word phrase"
+    },
+    "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx": {
+      "ahead": "lumeo",
+      "bytes": 46865,
+      "est_tokens": {
+        "lumeo": 429,
+        "paper": 27724,
+        "paper_compact": 12126,
+        "paper_script": 162
+      },
+      "lumeo": {
+        "detail_chars": 738,
+        "detail_facts": true,
+        "find": {
+          "chars": 169,
+          "command": "lumeo-office find pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx Confirm owners at",
+          "exit": 0
+        },
+        "find_at": [
+          "s5/shape:3/p1"
+        ],
+        "locate_chars": 977,
+        "locate_facts": true,
+        "outline": {
+          "chars": 808,
+          "command": "lumeo-office outline pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 738,
+          "command": "lumeo-office read pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx s5",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 18905,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 18905,
+        "detail_compact_chars": 8491,
+        "detail_facts": true,
+        "locate": {
+          "chars": 91990,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 91990,
+        "locate_compact_chars": 40014,
+        "locate_facts": true,
+        "script": {
+          "chars": 649,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Confirm owners at",
+      "shape_id": 3,
+      "slide": 5
+    },
+    "pptx--template-format-audit--account-template.pptx": {
+      "ahead": "lumeo",
+      "bytes": 30198,
+      "est_tokens": {
+        "lumeo": 498,
+        "paper": 36666,
+        "paper_compact": 15972,
+        "paper_script": 114
+      },
+      "lumeo": {
+        "detail_chars": 1636,
+        "detail_facts": true,
+        "find": {
+          "chars": 133,
+          "command": "lumeo-office find pptx--template-format-audit--account-template.pptx Brand color review",
+          "exit": 0
+        },
+        "find_at": [
+          "s2/shape:2/p1"
+        ],
+        "locate_chars": 355,
+        "locate_facts": true,
+        "outline": {
+          "chars": 222,
+          "command": "lumeo-office outline pptx--template-format-audit--account-template.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1636,
+          "command": "lumeo-office read pptx--template-format-audit--account-template.pptx s2",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 44642,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 44642,
+        "detail_compact_chars": 19546,
+        "detail_facts": true,
+        "locate": {
+          "chars": 102020,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 102020,
+        "locate_compact_chars": 44344,
+        "locate_facts": true,
+        "script": {
+          "chars": 454,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Brand color review",
+      "shape_id": 2,
+      "slide": 2
+    },
+    "pptx--whole-deck-append-template-dedup--template_alpha.pptx": {
+      "ahead": "lumeo",
+      "bytes": 30412,
+      "est_tokens": {
+        "lumeo": 232,
+        "paper": 24804,
+        "paper_compact": 11031,
+        "paper_script": 64
+      },
+      "lumeo": {
+        "detail_chars": 554,
+        "detail_facts": true,
+        "find": {
+          "chars": 101,
+          "command": "lumeo-office find pptx--whole-deck-append-template-dedup--template_alpha.pptx Alpha floating text",
+          "exit": 0
+        },
+        "find_at": [
+          "s3/shape:3/p1"
+        ],
+        "locate_chars": 374,
+        "locate_facts": true,
+        "outline": {
+          "chars": 273,
+          "command": "lumeo-office outline pptx--whole-deck-append-template-dedup--template_alpha.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 554,
+          "command": "lumeo-office read pptx--whole-deck-append-template-dedup--template_alpha.pptx s3",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 14420,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 14420,
+        "detail_compact_chars": 6579,
+        "detail_facts": true,
+        "locate": {
+          "chars": 84796,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 84796,
+        "locate_compact_chars": 37545,
+        "locate_facts": true,
+        "script": {
+          "chars": 258,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Alpha floating text",
+      "shape_id": 3,
+      "slide": 3
+    },
+    "pptx--whole-deck-append-template-dedup--template_beta.pptx": {
+      "ahead": "lumeo",
+      "bytes": 37355,
+      "est_tokens": {
+        "lumeo": 295,
+        "paper": 32927,
+        "paper_compact": 14732,
+        "paper_script": 69
+      },
+      "lumeo": {
+        "detail_chars": 701,
+        "detail_facts": true,
+        "find": {
+          "chars": 137,
+          "command": "lumeo-office find pptx--whole-deck-append-template-dedup--template_beta.pptx Beta point one",
+          "exit": 0
+        },
+        "find_at": [
+          "s2/shape:3/p1"
+        ],
+        "locate_chars": 479,
+        "locate_facts": true,
+        "outline": {
+          "chars": 342,
+          "command": "lumeo-office outline pptx--whole-deck-append-template-dedup--template_beta.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 701,
+          "command": "lumeo-office read pptx--whole-deck-append-template-dedup--template_beta.pptx s2",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 43228,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 43228,
+        "detail_compact_chars": 19355,
+        "detail_facts": true,
+        "locate": {
+          "chars": 88480,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 88480,
+        "locate_compact_chars": 39571,
+        "locate_facts": true,
+        "script": {
+          "chars": 275,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Beta point one",
+      "shape_id": 3,
+      "slide": 2
+    },
+    "text300.pptx": {
+      "ahead": "lumeo",
+      "bytes": 768887,
+      "est_tokens": {
+        "lumeo": 1996,
+        "paper": 7331412,
+        "paper_compact": 3239212,
+        "paper_script": 40177
+      },
+      "lumeo": {
+        "detail_chars": 1184,
+        "detail_facts": true,
+        "find": {
+          "chars": 170,
+          "command": "lumeo-office find text300.pptx Kestrel ledger checkpoint",
+          "exit": 0
+        },
+        "find_at": [
+          "s210/shape:9/p1"
+        ],
+        "locate_chars": 6801,
+        "locate_facts": true,
+        "outline": {
+          "chars": 6631,
+          "command": "lumeo-office outline text300.pptx",
+          "exit": 0
+        },
+        "read": {
+          "chars": 1184,
+          "command": "lumeo-office read text300.pptx s210",
+          "exit": 0
+        }
+      },
+      "paper": {
+        "detail": {
+          "chars": 110321,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "detail_chars": 110321,
+        "detail_compact_chars": 48852,
+        "detail_facts": true,
+        "locate": {
+          "chars": 29215329,
+          "exit": 0,
+          "stderr_tail": ""
+        },
+        "locate_chars": 29215329,
+        "locate_compact_chars": 12907994,
+        "locate_facts": true,
+        "script": {
+          "chars": 160707,
+          "exit": 0,
+          "has_phrase": true,
+          "stderr_tail": ""
+        }
+      },
+      "phrase": "Kestrel ledger checkpoint",
+      "shape_id": 9,
+      "slide": 210
+    }
+  },
+  "paper_script_chars": 583
+}

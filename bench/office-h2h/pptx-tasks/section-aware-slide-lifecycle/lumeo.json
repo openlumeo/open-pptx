@@ -1,0 +1,36 @@
+{
+  "ops": [
+    {
+      "op": "delete_slide",
+      "slide": "Superseded risk assessment"
+    },
+    {
+      "op": "move_slide",
+      "slide": "Financial summary",
+      "after": "Northstar leadership review",
+      "section": "Review"
+    },
+    {
+      "op": "duplicate_slide",
+      "slide": "Northstar leadership review",
+      "position": "end",
+      "section": "Close"
+    },
+    {
+      "op": "set_text",
+      "target": {
+        "slide": "s5",
+        "shape": "Title 1"
+      },
+      "text": "Appendix: planning assumptions"
+    },
+    {
+      "op": "set_text",
+      "target": {
+        "slide": "s5",
+        "shape": "Review summary"
+      },
+      "text": "Forecast uses signed contracts and qualified pipeline.\nCurrency rates are held at the September planning baseline."
+    }
+  ]
+}

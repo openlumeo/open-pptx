@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {"args": ["read", "{input}", "format:s1", "--full"], "save": "{work}/s1.json"},
+    {"args": ["read", "{input}", "format:s2", "--full"], "save": "{work}/s2.json"},
+    {
+      "python": [
+        "import json, sys",
+        "s1, s2, out = sys.argv[1:4]",
+        "def by_name(path):",
+        "    return {s['name']: s for s in json.load(open(path))['shapes']}",
+        "first, second = by_name(s1), by_name(s2)",
+        "paragraphs = []",
+        "for name in ['Priorities', 'Template annotation']:",
+        "    for n, p in enumerate(first[name]['paragraphs'], 1):",
+        "        b = p['bullet']",
+        "        paragraphs.append({'slide': 'Account priorities', 'object': name, 'paragraph': n,",
+        "                           'font': p['font'], 'size_pt': p['size_pt'], 'color_rgb': p['color_rgb'],",
+        "                           'bullet': {'kind': b['kind'], 'marker': b['marker'], 'font': b['font'], 'size_pt': b['size_pt']}})",
+        "def rgb(f):",
+        "    return 'none' if f['type'] == 'none' else f['rgb']",
+        "shapes = []",
+        "for name in ['Rollout banner', 'Reference panel', 'Review highlight']:",
+        "    s = second[name]",
+        "    shapes.append({'slide': 'Brand color review', 'object': name, 'fill_rgb': rgb(s['fill']), 'line_rgb': rgb(s['line'])})",
+        "json.dump({'paragraphs': paragraphs, 'shapes': shapes}, open(out, 'w'), indent=2, ensure_ascii=False)"
+      ],
+      "args": ["{work}/s1.json", "{work}/s2.json", "{output}"]
+    }
+  ]
+}

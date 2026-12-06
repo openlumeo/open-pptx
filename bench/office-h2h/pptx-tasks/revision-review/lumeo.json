@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {"args": ["diff", "{input:agenda-before.pptx}", "{input:agenda-after.pptx}", "--full"], "save": "{work}/agenda.json"},
+    {"args": ["diff", "{input:copy-before.pptx}", "{input:copy-after.pptx}", "--full"], "save": "{work}/copy.json"},
+    {"args": ["diff", "{input:brand-before.pptx}", "{input:brand-after.pptx}", "--full"], "save": "{work}/brand.json"},
+    {"args": ["diff", "{input:handoff-before.pptx}", "{input:handoff-after.pptx}", "--full"], "save": "{work}/handoff.json"},
+    {"args": ["diff", "{input:approved-before.pptx}", "{input:approved-after.pptx}", "--full"], "save": "{work}/approved.json"},
+    {
+      "python": [
+        "import json, sys",
+        "pairs, work, out = sys.argv[1:4]",
+        "wanted = ['slide_order', 'text', 'table', 'notes', 'list']",
+        "reviews = []",
+        "for pair in json.load(open(pairs)):",
+        "    content = json.load(open(work + '/' + pair['review'] + '.json'))['content']",
+        "    changes = []",
+        "    for c in content['changes']:",
+        "        if c['kind'] not in wanted:",
+        "            continue",
+        "        before, after = c['before'], c['after']",
+        "        if c['kind'] == 'list':",
+        "            keys = ['kind', 'marker', 'font', 'size_pt']",
+        "            before = [{k: p[k] for k in keys} for p in before]",
+        "            after = [{k: p[k] for k in keys} for p in after]",
+        "        changes.append({'kind': c['kind'], 'slide': c['slide_title'], 'shape_id': c['shape_id'], 'before': before, 'after': after})",
+        "    reviews.append({'review': pair['review'], 'changes': changes})",
+        "json.dump({'reviews': reviews}, open(out, 'w'), indent=2, ensure_ascii=False)"
+      ],
+      "args": ["{input:reviews.json}", "{work}", "{output}"]
+    }
+  ]
+}

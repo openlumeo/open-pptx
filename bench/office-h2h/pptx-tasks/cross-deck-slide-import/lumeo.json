@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "args": [
+        "apply",
+        "{input:eval_fixture_pair_destination.pptx}",
+        "--ops",
+        "[{\"op\":\"import_slide\",\"source\":\"{input:eval_fixture_pair_source.pptx}\",\"slide\":\"Partner growth plan\",\"appearance\":\"destination_layout\",\"layout\":{\"slide\":\"Financial summary\"},\"placeholders\":{\"Growth actions\":\"Content Placeholder 2\"}}]",
+        "--out",
+        "{output}"
+      ]
+    }
+  ]
+}

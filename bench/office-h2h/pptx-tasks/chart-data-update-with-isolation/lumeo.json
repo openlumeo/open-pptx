@@ -1,0 +1,28 @@
+{
+  "ops": [
+    {
+      "op": "set_chart_data",
+      "target": {"slide": "Regional forecast", "shape": "Current forecast"},
+      "categories": ["North", "South"],
+      "series": [{"name": "FY27", "values": [10, 20]}]
+    },
+    {
+      "op": "set_chart_data",
+      "target": {"slide": "Regional forecast", "shape": "North forecast"},
+      "categories": ["North", "South"],
+      "series": [{"name": "FY27", "values": [11, 21]}]
+    },
+    {
+      "op": "set_chart_data",
+      "target": {"slide": "Regional comparison", "shape": "South forecast"},
+      "categories": ["North", "South"],
+      "series": [{"name": "FY27", "values": [12, 22]}]
+    },
+    {
+      "op": "set_chart_data",
+      "target": {"slide": "Regional comparison", "shape": "Historical forecast"},
+      "categories": ["North", "South"],
+      "series": [{"name": "FY27", "values": [3, 6]}]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {
+        "text": "ACME ARR",
+        "slide": "s2"
+      },
+      "with": "NORTHSTAR ARR"
+    },
+    {
+      "op": "delete_shape",
+      "target": {
+        "slide": "s2",
+        "shape": "Old account caption"
+      }
+    },
+    {
+      "op": "arrange_shape",
+      "target": "s5/shape:10",
+      "behind": "s5/shape:3"
+    }
+  ]
+}

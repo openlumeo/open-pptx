@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "args": [
+        "apply",
+        "{input:leadership-review.pptx}",
+        "--ops",
+        "[{\"op\":\"import_slide\",\"source\":\"{input:partner-launch.pptx}\",\"slide\":\"Partner launch readiness\",\"appearance\":\"keep_look\"}]",
+        "--out",
+        "{output}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ops": [
+    {
+      "op": "insert_table_column",
+      "target": {"slide": "Regional forecast", "shape": "Regional forecast table"},
+      "after": 5,
+      "values": ["", "FY27 Q1", "20", "17", "16", "15"]
+    },
+    {
+      "op": "merge_table_cells",
+      "target": {"slide": "Regional forecast", "shape": "Regional forecast table"},
+      "from": "r1/c1",
+      "to": "r1/c6"
+    },
+    {
+      "op": "insert_table_row",
+      "target": {"slide": "Regional forecast", "shape": "Regional forecast table"},
+      "after": 5,
+      "values": ["Central", "7", "8", "9", "10", "11"]
+    }
+  ]
+}

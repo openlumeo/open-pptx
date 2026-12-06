@@ -1,0 +1,14 @@
+{
+  "ops": [
+    {
+      "op": "freeze_autofit",
+      "target": {"slide": "Operating assumptions", "shape": "Market assumptions"},
+      "min_size": 14
+    },
+    {
+      "op": "freeze_autofit",
+      "target": {"slide": "Operating assumptions", "shape": "Delivery assumptions"},
+      "min_size": 14
+    }
+  ]
+}

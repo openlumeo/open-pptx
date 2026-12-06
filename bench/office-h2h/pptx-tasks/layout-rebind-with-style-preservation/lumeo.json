@@ -1,0 +1,12 @@
+{
+  "ops": [
+    {
+      "op": "apply_layout",
+      "slide": "Market outlook",
+      "layout": "House Blue",
+      "reset_formatting": [
+        "Market summary"
+      ]
+    }
+  ]
+}

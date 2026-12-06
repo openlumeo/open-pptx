@@ -1,0 +1,32 @@
+{
+  "note": "set_chart_data is agent D's op (schema fixed in the phase-2 brief); until it is merged this spec is refused as a whole and scores 0.",
+  "ops": [
+    {
+      "op": "copy_shape",
+      "target": {"slide": "s4", "shape": "Current forecast"},
+      "to": "s1",
+      "name": "Current forecast Copy",
+      "left": 0.5, "top": 1.8, "width": 8, "height": 4.6
+    },
+    {
+      "op": "copy_shape",
+      "target": {"slide": "s2", "shape": "Primary partner logo"},
+      "to": "s1",
+      "name": "Executive Logo",
+      "left": 9, "top": 1.8, "width": 2.7, "height": 1.5
+    },
+    {
+      "op": "copy_shape",
+      "target": {"slide": "s6", "shape": "Customer source link"},
+      "to": "s1",
+      "name": "Executive Link",
+      "left": 9, "top": 3.8, "width": 3.6, "height": 0.9
+    },
+    {
+      "op": "set_chart_data",
+      "target": {"slide": "s1", "shape": "Current forecast Copy"},
+      "categories": ["North", "South"],
+      "series": [{"name": "Pipeline", "values": [17, 23]}]
+    }
+  ]
+}

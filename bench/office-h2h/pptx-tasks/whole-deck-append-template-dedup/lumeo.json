@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "args": [
+        "apply",
+        "{input:template_alpha.pptx}",
+        "--ops",
+        "[{\"op\":\"append_deck\",\"source\":\"{input:template_beta.pptx}\",\"appearance\":\"source_template\"}]",
+        "--out",
+        "{output}"
+      ]
+    }
+  ]
+}

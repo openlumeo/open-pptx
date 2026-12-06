@@ -1,0 +1,1651 @@
+{
+  "appearance-preserving-slide-handoff--leadership-review.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 12653,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/charts/_rels/chart1.xml.rels",
+          "ppt/charts/chart1.xml",
+          "ppt/embeddings/Microsoft_Excel_Sheet1.xlsx",
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide2.xml.rels",
+          "ppt/slides/slide2.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 12672,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/charts/_rels/chart1.xml.rels",
+          "ppt/charts/chart1.xml",
+          "ppt/embeddings/Microsoft_Excel_Sheet1.xlsx",
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide2.xml.rels",
+          "ppt/slides/slide2.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/appearance-preserving-slide-handoff--leadership-review.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 9,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 9,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 2,
+    "word": "Northstar",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "cross-deck-slide-import--eval_fixture_pair_destination.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 1983,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide5.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 1983,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide5.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/cross-deck-slide-import--eval_fixture_pair_destination.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 9,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 9,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 5,
+    "word": "Northstar",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "cross-deck-slide-import--eval_fixture_pair_source.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 16237,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/charts/_rels/chart1.xml.rels",
+          "ppt/charts/chart1.xml",
+          "ppt/embeddings/Microsoft_Excel_Sheet1.xlsx",
+          "ppt/media/image1.png",
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 16362,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/charts/_rels/chart1.xml.rels",
+          "ppt/charts/chart1.xml",
+          "ppt/embeddings/Microsoft_Excel_Sheet1.xlsx",
+          "ppt/media/image1.png",
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/cross-deck-slide-import--eval_fixture_pair_source.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 1,
+    "word": "Partner",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 8149,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 18002,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 8,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 3539,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 6,
+    "word": "MERIDIAN",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "group-aware-shape-targeting--eval_fixture_01_perception.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 75926,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image.png",
+          "ppt/notesSlides/_rels/notesSlide5.xml.rels",
+          "ppt/notesSlides/notesSlide5.xml",
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide5.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 84518,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image.png",
+          "ppt/notesSlides/_rels/notesSlide5.xml.rels",
+          "ppt/notesSlides/notesSlide5.xml",
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide5.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/group-aware-shape-targeting--eval_fixture_01_perception.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 9,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "kind": "UnsupportedStructureError",
+        "message": "slide placeholder idx 77 (type SUBTITLE) has no layout placeholder with the same idx; PowerPoint placeholder inheritance requires an exact idx match",
+        "status": "refused"
+      }
+    },
+    "slides": 5,
+    "word": "NORTHSTAR",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "isolate-shared-image-replacement--eval_fixture_03_objects.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 4738,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide7.xml.rels",
+          "ppt/notesSlides/notesSlide7.xml",
+          "ppt/slides/_rels/slide7.xml.rels",
+          "ppt/slides/slide7.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 4738,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide7.xml.rels",
+          "ppt/notesSlides/notesSlide7.xml",
+          "ppt/slides/_rels/slide7.xml.rels",
+          "ppt/slides/slide7.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/isolate-shared-image-replacement--eval_fixture_03_objects.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 7,
+    "word": "VECTOR",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--appearance-preserving-slide-handoff--partner-launch.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 9101,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image1.png",
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 9137,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image1.png",
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--appearance-preserving-slide-handoff--partner-launch.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 1,
+    "word": "Partner",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 14997,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+          "ppt/notesSlides/notesSlide6.xml",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/charts/chart7.xml",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 24640,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+          "ppt/notesSlides/notesSlide6.xml",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/charts/chart7.xml",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 3536,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 6,
+    "word": "VECTOR",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 9007,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+          "ppt/notesSlides/notesSlide6.xml",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 16687,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+          "ppt/notesSlides/notesSlide6.xml",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 3539,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 6,
+    "word": "HELIX",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 75926,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image.png",
+          "ppt/notesSlides/_rels/notesSlide5.xml.rels",
+          "ppt/notesSlides/notesSlide5.xml",
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide5.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 84518,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image.png",
+          "ppt/notesSlides/_rels/notesSlide5.xml.rels",
+          "ppt/notesSlides/notesSlide5.xml",
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide5.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 9,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "kind": "UnsupportedStructureError",
+        "message": "slide placeholder idx 77 (type SUBTITLE) has no layout placeholder with the same idx; PowerPoint placeholder inheritance requires an exact idx match",
+        "status": "refused"
+      }
+    },
+    "slides": 5,
+    "word": "NORTHSTAR",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 12643,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 12656,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+          "ppt/notesSlides/notesSlide1.xml",
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--merge-safe-table-expansion--eval_fixture_03_objects.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 1,
+    "word": "Regional",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 14997,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+          "ppt/notesSlides/notesSlide6.xml",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/charts/chart7.xml",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 24640,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+          "ppt/notesSlides/notesSlide6.xml",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/charts/chart7.xml",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--relationship-safe-shape-copy--eval_fixture_03_objects.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 6,
+    "word": "VECTOR",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--revision-review--brand-after.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 2509,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 2522,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--revision-review--brand-after.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 1,
+    "word": "Action",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--revision-review--brand-before.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 2571,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 2584,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--revision-review--brand-before.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 1,
+    "word": "Action",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--revision-review--handoff-after.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 2465,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 2478,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--revision-review--handoff-after.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 1,
+    "word": "Account",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--revision-review--handoff-before.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 2385,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 2398,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide1.xml.rels",
+          "ppt/slides/slide1.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--revision-review--handoff-before.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 1,
+    "word": "Account",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 4199,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide4.xml.rels",
+          "ppt/notesSlides/notesSlide4.xml",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [
+          "ppt/slides/_rels/slide4.xml.rels",
+          "ppt/slides/slide4.xml"
+        ],
+        "bytes_changed": 7811,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/notesSlides/_rels/notesSlide3.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": false,
+        "removed": [
+          "ppt/notesSlides/_rels/notesSlide4.xml.rels",
+          "ppt/notesSlides/notesSlide4.xml",
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/slide5.xml",
+          "ppt/slides/slide6.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": [
+          "ppt/notesSlides/_rels/notesSlide3.xml.rels",
+          "+ppt/slides/_rels/slide4.xml.rels",
+          "+ppt/slides/slide4.xml",
+          "-ppt/slides/_rels/slide5.xml.rels",
+          "-ppt/slides/slide5.xml"
+        ]
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--section-aware-slide-lifecycle--eval_fixture_04_structure.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 9,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [
+          "ppt/slides/_rels/slide4.xml.rels",
+          "ppt/slides/slide4.xml"
+        ],
+        "bytes_changed": 3965,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/notesSlides/_rels/notesSlide3.xml.rels",
+          "ppt/notesSlides/_rels/notesSlide4.xml.rels",
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide1.xml",
+          "ppt/slides/slide5.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": false,
+        "removed": [
+          "ppt/slides/_rels/slide6.xml.rels",
+          "ppt/slides/slide6.xml"
+        ],
+        "status": "ok",
+        "unexpected": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/notesSlides/_rels/notesSlide3.xml.rels",
+          "ppt/notesSlides/_rels/notesSlide4.xml.rels",
+          "ppt/slides/_rels/slide5.xml.rels",
+          "ppt/slides/slide5.xml",
+          "+ppt/slides/_rels/slide4.xml.rels",
+          "+ppt/slides/slide4.xml",
+          "-ppt/slides/_rels/slide6.xml.rels",
+          "-ppt/slides/slide6.xml"
+        ]
+      }
+    },
+    "slides": 5,
+    "word": "Northstar",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--template-format-audit--account-template.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 5267,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide2.xml.rels",
+          "ppt/slides/slide2.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 5267,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/slides/_rels/slide2.xml.rels",
+          "ppt/slides/slide2.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--template-format-audit--account-template.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 7,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 2,
+    "word": "Account",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--whole-deck-append-template-dedup--template_alpha.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 2185,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image1.png",
+          "ppt/slides/_rels/slide3.xml.rels",
+          "ppt/slides/slide3.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 2351,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image1.png",
+          "ppt/slides/_rels/slide3.xml.rels",
+          "ppt/slides/slide3.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--whole-deck-append-template-dedup--template_alpha.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 8,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 8,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 3,
+    "word": "Overview",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  },
+  "pptx--whole-deck-append-template-dedup--template_beta.pptx": {
+    "delete_last": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 1795,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image1.png",
+          "ppt/slides/_rels/slide4.xml.rels",
+          "ppt/slides/slide4.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 1961,
+        "changed": [
+          "[Content_Types].xml",
+          "ppt/_rels/presentation.xml.rels",
+          "ppt/presentation.xml"
+        ],
+        "kind": null,
+        "message": null,
+        "orphans_left": [],
+        "pass": true,
+        "removed": [
+          "ppt/media/image1.png",
+          "ppt/slides/_rels/slide4.xml.rels",
+          "ppt/slides/slide4.xml"
+        ],
+        "slide_gone": true,
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "file": "tests/corpus/paper-evals/pptx--whole-deck-append-template-dedup--template_beta.pptx",
+    "one_word": {
+      "lumeo": {
+        "added": [],
+        "bytes_changed": 8,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      },
+      "paper": {
+        "added": [],
+        "bytes_changed": 8,
+        "changed": [
+          "ppt/slides/slide1.xml"
+        ],
+        "edit_present": true,
+        "kind": null,
+        "message": null,
+        "pass": true,
+        "removed": [],
+        "status": "ok",
+        "unexpected": []
+      }
+    },
+    "slides": 4,
+    "word": "Overview",
+    "word_slide_part": "ppt/slides/slide1.xml"
+  }
+}
