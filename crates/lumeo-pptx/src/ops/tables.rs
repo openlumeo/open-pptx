@@ -801,8 +801,7 @@ fn delete_table_row(engine: &mut PptxEngine, op: &Value, ctx: &mut OpCtx) -> Res
         if s.r == d {
             let to = g.cells[d + 1][s.c];
             move_origin(doc, g.cells[d][s.c], to, s.rows - 1, s.cols);
-            for c in s.c + 1..s.c + s.cols {
-                let tc = g.cells[d + 1][c];
+            for &tc in &g.cells[d + 1][s.c + 1..s.c + s.cols] {
                 cover(doc, tc, true, false);
             }
             ctx.side_effect(
@@ -888,9 +887,8 @@ fn delete_table_column(engine: &mut PptxEngine, op: &Value, ctx: &mut OpCtx) -> 
         if s.c == d {
             let to = g.cells[s.r][d + 1];
             move_origin(doc, g.cells[s.r][d], to, s.rows, s.cols - 1);
-            for r in s.r + 1..s.r + s.rows {
-                let tc = g.cells[r][d + 1];
-                cover(doc, tc, false, true);
+            for row in &g.cells[s.r + 1..s.r + s.rows] {
+                cover(doc, row[d + 1], false, true);
             }
             ctx.side_effect(
                 format!("{label}/r{}/c{}", s.r + 1, d + 2),
@@ -1067,12 +1065,11 @@ fn merge_table_cells(engine: &mut PptxEngine, op: &Value, ctx: &mut OpCtx) -> Re
         .collect();
     // texts of covered cells (a merged cell's covered cells have none of their own)
     let mut moved: Vec<(usize, usize, String)> = vec![];
-    for r in r1..=r2 {
-        for c in c1..=c2 {
+    for (r, row) in g.cells.iter().enumerate().take(r2 + 1).skip(r1) {
+        for (c, &tc) in row.iter().enumerate().take(c2 + 1).skip(c1) {
             if (r, c) == (r1, c1) {
                 continue;
             }
-            let tc = g.cells[r][c];
             let covered_old = sp.iter().any(|s| s.contains(r, c) && (s.r, s.c) != (r, c));
             if covered_old {
                 continue;
@@ -1122,9 +1119,8 @@ fn merge_table_cells(engine: &mut PptxEngine, op: &Value, ctx: &mut OpCtx) -> Re
             set_cell_text(doc, src, "")?;
         }
     }
-    for r in r1..=r2 {
-        for c in c1..=c2 {
-            let tc = g.cells[r][c];
+    for (r, row) in g.cells.iter().enumerate().take(r2 + 1).skip(r1) {
+        for (c, &tc) in row.iter().enumerate().take(c2 + 1).skip(c1) {
             if (r, c) == (r1, c1) {
                 doc.remove_attr(tc, NS_NONE, "hMerge");
                 doc.remove_attr(tc, NS_NONE, "vMerge");

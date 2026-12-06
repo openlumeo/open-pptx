@@ -915,7 +915,7 @@ fn set_chart_data(engine: &mut PptxEngine, op: &Value, ctx: &mut OpCtx) -> Resul
             writes.push((lay.cat(k), Val::Str(c.clone()), like));
         }
         for (i, &line) in lines.iter().enumerate() {
-            for k in 0..n {
+            for (k, value) in want.series[i].1.iter().enumerate().take(n) {
                 let like = if k > 0 {
                     Some(lay.at(line, k - 1))
                 } else if i > 0 {
@@ -923,7 +923,7 @@ fn set_chart_data(engine: &mut PptxEngine, op: &Value, ctx: &mut OpCtx) -> Resul
                 } else {
                     None
                 };
-                let v = match want.series[i].1[k] {
+                let v = match *value {
                     Some(x) => Val::Num(x),
                     None => Val::Empty,
                 };

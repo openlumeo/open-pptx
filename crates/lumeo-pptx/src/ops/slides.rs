@@ -392,9 +392,9 @@ fn choose_section(
         ),
     )
     .at("section");
-    for k in lo..=hi {
+    for (k, sec) in pres.sections.iter().enumerate().take(hi + 1).skip(lo) {
         let mut fixed = op.clone();
-        fixed["section"] = json!(pres.sections[k].name);
+        fixed["section"] = json!(sec.name);
         r = r.with_option(FixOption::ops(
             format!("Join section {}", name(k)),
             vec![fixed],
