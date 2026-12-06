@@ -20,7 +20,7 @@ const PAIR_SRC: &str = "cross-deck-slide-import--eval_fixture_pair_source.pptx";
 const PAIR_DST: &str = "cross-deck-slide-import--eval_fixture_pair_destination.pptx";
 
 fn run(args: &[&str]) -> (i32, Value) {
-    let out = Command::new(env!("CARGO_BIN_EXE_open-pptx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-pptx"))
         .args(args)
         .output()
         .unwrap();

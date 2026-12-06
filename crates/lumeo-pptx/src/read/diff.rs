@@ -1,5 +1,5 @@
 //! Deck comparison (agent E): what changed between two versions of a deck,
-//! as a reviewer sees it. `open-pptx diff BEFORE.pptx AFTER.pptx` adds it
+//! as a reviewer sees it. `lumeo-pptx diff BEFORE.pptx AFTER.pptx` adds it
 //! under `content`.
 //!
 //! Slides are matched by their permanent slide id (`p:sldId/@id`), shapes by

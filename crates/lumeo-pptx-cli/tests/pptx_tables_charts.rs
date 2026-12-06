@@ -19,7 +19,7 @@ const TABLES: &str = "pptx--merge-safe-table-expansion--eval_fixture_03_objects.
 const CHARTS: &str = "pptx--chart-data-update-with-isolation--eval_fixture_03_objects.pptx";
 
 fn run(args: &[&str], stdin: Option<&str>) -> (i32, Value) {
-    let mut child = Command::new(env!("CARGO_BIN_EXE_open-pptx"))
+    let mut child = Command::new(env!("CARGO_BIN_EXE_lumeo-pptx"))
         .args(args)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())

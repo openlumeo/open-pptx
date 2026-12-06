@@ -1,24 +1,24 @@
 ---
-name: open-pptx
-description: "Work with Microsoft PowerPoint `.pptx` files using the installed `open-pptx` command line: read, edit and combine presentations, including slides, sections, custom shows, layouts, shapes, groups, pictures, tables, charts with their data, speaker notes, inherited formatting and deck comparisons. Use it for any PowerPoint task instead of installing or scripting another library."
+name: lumeo-pptx
+description: "Work with Microsoft PowerPoint `.pptx` files using the installed `lumeo-pptx` command line: read, edit and combine presentations, including slides, sections, custom shows, layouts, shapes, groups, pictures, tables, charts with their data, speaker notes, inherited formatting and deck comparisons. Use it for any PowerPoint task instead of installing or scripting another library."
 ---
 
-# open-pptx for PowerPoint
+# lumeo-pptx for PowerPoint
 
-Edit PowerPoint files only with `open-pptx`: never unzip the XML or rebuild the file with another library. Output: one line of JSON.
+Edit PowerPoint files only with `lumeo-pptx`: never unzip the XML or rebuild the file with another library. Output: one line of JSON.
 
 ## Commands
 
 ```sh
-open-pptx outline deck.pptx                     # slides with titles, layouts, sections; custom shows
-open-pptx read deck.pptx s3                     # every shape: id, name, kind, group, z, placeholder, inches, text
-open-pptx read deck.pptx s3/shape:7             # paragraphs and runs; also s3/shape:9/r2/c3, s3/notes, layout:NAME
-open-pptx read deck.pptx slides                 # lists: sections layouts placeholders masters custom_shows notes charts chart_data images pictures tables parts
-open-pptx read deck.pptx format:s3/shape:7      # effective font, size, RGB colour, bullet, fill and line, each with where it came from
-open-pptx find deck.pptx "berth fees"           # --slide S, --shape SH, --match exact
-open-pptx diff before.pptx after.pptx --full    # content.changes: slide order, text, tables, notes, lists, ...
-open-pptx apply deck.pptx ops.json --out out/deck.pptx
-open-pptx schema pptx copy_shape set_chart_data # ops' fields, example, rules (several in one call)
+lumeo-pptx outline deck.pptx                     # slides with titles, layouts, sections; custom shows
+lumeo-pptx read deck.pptx s3                     # every shape: id, name, kind, group, z, placeholder, inches, text
+lumeo-pptx read deck.pptx s3/shape:7             # paragraphs and runs; also s3/shape:9/r2/c3, s3/notes, layout:NAME
+lumeo-pptx read deck.pptx slides                 # lists: sections layouts placeholders masters custom_shows notes charts chart_data images pictures tables parts
+lumeo-pptx read deck.pptx format:s3/shape:7      # effective font, size, RGB colour, bullet, fill and line, each with where it came from
+lumeo-pptx find deck.pptx "berth fees"           # --slide S, --shape SH, --match exact
+lumeo-pptx diff before.pptx after.pptx --full    # content.changes: slide order, text, tables, notes, lists, ...
+lumeo-pptx apply deck.pptx ops.json --out out/deck.pptx
+lumeo-pptx schema pptx copy_shape set_chart_data # ops' fields, example, rules (several in one call)
 ```
 
 `apply` runs all ops or none, verifies and saves to `--out` (or `--in-place`). Put every edit in one `apply`.
@@ -32,7 +32,7 @@ open-pptx schema pptx copy_shape set_chart_data # ops' fields, example, rules (s
 
 ## Ops
 
-`?` = optional. `open-pptx schema pptx OP [OP ...]` prints ops with an example: ask for all you need at once.
+`?` = optional. `lumeo-pptx schema pptx OP [OP ...]` prints ops with an example: ask for all you need at once.
 
 - Text: `replace_text {target, with, all?}` rewrites only the characters that differ and keeps run formatting. `set_text {target, text? | paragraphs?}` replaces a shape's, cell's or the notes' whole text; `paragraphs` items can be `{"runs": [{"text": "Fees: ", "bold": true}, {"text": "unchanged"}]}`.
 - Notes: `set_notes {slide, text? | paragraphs?}`. A slide without notes gets its own notes page; no other slide is touched, and reading never creates notes.

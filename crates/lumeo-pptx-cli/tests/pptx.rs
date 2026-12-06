@@ -19,7 +19,7 @@ const TEXT: &str = "freeze-autofit-with-explicit-sizing--eval_fixture_02_text.pp
 const PERCEPTION: &str = "group-aware-shape-targeting--eval_fixture_01_perception.pptx";
 
 fn run(args: &[&str], stdin: Option<&str>) -> (i32, Value) {
-    let mut child = Command::new(env!("CARGO_BIN_EXE_open-pptx"))
+    let mut child = Command::new(env!("CARGO_BIN_EXE_lumeo-pptx"))
         .args(args)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
@@ -99,7 +99,7 @@ fn schema_lists_the_pptx_ops_and_shows_one() {
     assert_eq!(v["op"], "set_notes");
     assert_eq!(v["required"], json!(["slide"]));
     let (_, help) = {
-        let out = Command::new(env!("CARGO_BIN_EXE_open-pptx"))
+        let out = Command::new(env!("CARGO_BIN_EXE_lumeo-pptx"))
             .arg("--help")
             .output()
             .unwrap();

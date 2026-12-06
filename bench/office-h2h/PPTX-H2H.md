@@ -10,7 +10,7 @@ script's docstring before its first run (phase-4 rule 2). Raw numbers are in
 Re-run (about 15 minutes):
 
 ```
-cargo build --release -p open-pptx
+cargo build --release -p lumeo-pptx-cli
 cd bench/office-h2h && export PPTX_WORK=/some/scratch
 python3 -I pptx_env.py; python3 -I pptx_traps.py; python3 -I pptx_readsize.py
 python3 -I pptx_preserve.py; python3 -I pptx_hostile.py; python3 -I pptx_perf.py 5

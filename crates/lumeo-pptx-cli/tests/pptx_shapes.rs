@@ -19,7 +19,7 @@ const PERCEPTION: &str = "group-aware-shape-targeting--eval_fixture_01_perceptio
 const OBJECTS: &str = "isolate-shared-image-replacement--eval_fixture_03_objects.pptx";
 
 fn run(args: &[&str]) -> (i32, Value) {
-    let out = Command::new(env!("CARGO_BIN_EXE_open-pptx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-pptx"))
         .args(args)
         .output()
         .unwrap();

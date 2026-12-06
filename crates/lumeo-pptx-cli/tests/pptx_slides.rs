@@ -20,7 +20,7 @@ const PERCEPTION: &str =
     "pptx--layout-rebind-with-style-preservation--eval_fixture_01_perception.pptx";
 
 fn run(args: &[&str]) -> (i32, Value) {
-    let out = Command::new(env!("CARGO_BIN_EXE_open-pptx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-pptx"))
         .args(args)
         .output()
         .unwrap();

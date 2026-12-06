@@ -9,7 +9,7 @@ unmodified grader scores the output. Lumeo was added to that harness as one more
 the guide swapped. Each of Paper's five models ran each of Paper's 15 pptx tasks once per setup,
 as in Paper's post.
 
-| | Paper (paper-pptx) | Lumeo (open-pptx) |
+| | Paper (paper-pptx) | Lumeo (lumeo-pptx) |
 |---|---|---|
 | Passed (5 models x 15 tasks x 1 trial) | 72/75 (96.0%) | 72/75 (96.0%) |
 | Tokens, all graded trials | 53.7M | 12.9M (-76%) |
@@ -45,12 +45,12 @@ are not in this repository.
 ## The same tasks without a model
 
 `office-h2h/run_pptx_tasks.py` applies a fixed list of Lumeo ops to each of Paper's 15 pptx tasks and grades the
-output with the task's own grader, copied unmodified. With this repository's `open-pptx`, Lumeo passes 15/15.
+output with the task's own grader, copied unmodified. With this repository's `lumeo-pptx`, Lumeo passes 15/15.
 The op lists were written by the engine's developers, with Paper's graders available
 to them: they test what the engine can express, not what a model does with it.
 
 ```sh
-cargo build --release -p open-pptx
+cargo build --release -p lumeo-pptx-cli
 PAPER_EVALS=/path/to/paper-office-evals python3 -I bench/office-h2h/run_pptx_tasks.py
 ```
 

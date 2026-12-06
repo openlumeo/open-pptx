@@ -1,9 +1,9 @@
-# open-pptx
+# lumeo-pptx
 
 Lumeo Office for PowerPoint: a command line, an MCP server and a Python package that let AI agents edit
 existing PowerPoint presentations (.pptx) without breaking them.
 
-An agent sends JSON ops. `open-pptx` applies all of them or none, checks the result and saves it, and it
+An agent sends JSON ops. `lumeo-pptx` applies all of them or none, checks the result and saves it, and it
 reports every change it made, including the ones that followed from the request. Parts of the file
 that an edit does not need are written back byte for byte. When an op cannot be done safely, it is
 refused with a reason written for a model and, when the fix is knowable, ready-to-run corrected ops.
@@ -15,7 +15,7 @@ What it covers: text with its run formatting, slides added, duplicated, moved an
 
 Agents asked to change an Office file tend to unzip it and edit the XML, or to regenerate it with a
 library that drops what it does not model. Both break real files: references go stale, formatting
-and comments disappear, the application refuses to open the result or "repairs" it. open-pptx is built
+and comments disappear, the application refuses to open the result or "repairs" it. lumeo-pptx is built
 for the other case: a person's existing file, where everything except the requested change must
 stay as it was, and where the agent needs to know what its edit touched.
 
@@ -24,25 +24,25 @@ stay as it was, and where the agent needs to know what its edit touched.
 Needs a recent stable Rust (tested with 1.99 and 1.100).
 
 ```sh
-git clone https://github.com/openlumeo/open-pptx && cd open-pptx
-cargo install --path crates/open-pptx   # the open-pptx command
-cargo install --path crates/lumeo-mcp   # the open-pptx-mcp server
-pip install ./crates/lumeo-py           # the Python package open_pptx (built with maturin)
+git clone https://github.com/openlumeo/lumeo-pptx && cd lumeo-pptx
+cargo install --path crates/lumeo-pptx-cli   # the lumeo-pptx command
+cargo install --path crates/lumeo-mcp        # the lumeo-pptx-mcp server
+pip install ./crates/lumeo-py                # the Python package lumeo_pptx (built with maturin)
 ```
 
-Release binaries and wheels (`pip install open-pptx`) come with tagged releases.
+Release binaries and wheels (`pip install lumeo-pptx`) come with tagged releases.
 
 ## Quick start
 
 ```sh
 cp tests/corpus/paper-evals/pptx--clone-slide-with-independent-graphs--eval_fixture_04_structure.pptx /tmp/deck.pptx
 cd /tmp
-open-pptx outline deck.pptx                    # slides, layouts, sections, custom shows
-open-pptx read deck.pptx s2                    # every shape: id, name, kind, position, text
-open-pptx find deck.pptx "Quarterly forecast"
-open-pptx apply deck.pptx '[{"op":"replace_text","target":{"text":"Quarterly forecast","slide":"s2"},"with":"Annual forecast"},{"op":"move_slide","slide":"s4","after":"s5"}]' --out deck-v2.pptx
-open-pptx diff deck.pptx deck-v2.pptx --full   # slide order, text, tables, notes, as a reviewer sees them
-open-pptx schema pptx replace_text move_slide  # ops with an example and their rules
+lumeo-pptx outline deck.pptx                    # slides, layouts, sections, custom shows
+lumeo-pptx read deck.pptx s2                    # every shape: id, name, kind, position, text
+lumeo-pptx find deck.pptx "Quarterly forecast"
+lumeo-pptx apply deck.pptx '[{"op":"replace_text","target":{"text":"Quarterly forecast","slide":"s2"},"with":"Annual forecast"},{"op":"move_slide","slide":"s4","after":"s5"}]' --out deck-v2.pptx
+lumeo-pptx diff deck.pptx deck-v2.pptx --full   # slide order, text, tables, notes, as a reviewer sees them
+lumeo-pptx schema pptx replace_text move_slide  # ops with an example and their rules
 ```
 
 Output is one line of JSON; `--full` prints the complete report. Exit codes: 0 done, 2 refused
@@ -51,20 +51,20 @@ whole manual for a model; give it to your agent as a skill.
 
 ## MCP server and Python
 
-`claude mcp add open-pptx -- open-pptx-mcp` (or any MCP client, stdio). Tools: open, outline, read, find, explain, plan, commit, verify, undo, save, close, op_schema. The server's
+`claude mcp add lumeo-pptx -- lumeo-pptx-mcp` (or any MCP client, stdio). Tools: open, outline, read, find, explain, plan, commit, verify, undo, save, close, op_schema. The server's
 instructions and tool descriptions carry the editing loop and how to act on each refusal.
 
 ```python
-import open_pptx
+import lumeo_pptx
 
-doc = open_pptx.open("deck.pptx")
+doc = lumeo_pptx.open("deck.pptx")
 doc.outline(budget=2000)
 receipt = doc.commit([{"op": "set_notes", "slide": "s2", "text": "Say the date."}], expect=doc.revision)
 assert doc.verify()["passed"]
 doc.save("deck-v3.pptx")
 ```
 
-Every failure raises `open_pptx.Refusal` with `kind`, `where_`, `why`, `retryable` and `options`. The MCP,
+Every failure raises `lumeo_pptx.Refusal` with `kind`, `where_`, `why`, `retryable` and `options`. The MCP,
 Python and Rust reference is [`docs/API.md`](docs/API.md).
 
 ## Benchmark: Paper's harness
@@ -72,7 +72,7 @@ Python and Rust reference is [`docs/API.md`](docs/API.md).
 Paper Instruments' published Office eval (Harbor + OpenCode, Paper's tasks and unmodified graders),
 with Lumeo added as one more setup: 15 pptx tasks x 5 models x 1 trial per setup, Paper's method.
 
-| | Paper (paper-pptx) | Lumeo (open-pptx) |
+| | Paper (paper-pptx) | Lumeo (lumeo-pptx) |
 |---|---|---|
 | Passed (5 models x 15 tasks x 1 trial) | 72/75 (96.0%) | 72/75 (96.0%) |
 | Tokens, all graded trials | 53.7M | 12.9M (-76%) |
@@ -114,7 +114,8 @@ From [`bench/office-h2h/PPTX-H2H.md`](bench/office-h2h/PPTX-H2H.md), on generate
 - `crates/lumeo-core`: the package layer (safe zip intake, byte-preserving save) and the agent contract
   (ops, receipts, refusals, verify).
 - `crates/lumeo-pptx`: the engine.
-- `crates/lumeo-office`: opens a file as an editing session. `crates/open-pptx`: the command line.
+- `crates/lumeo-office`: opens a file as an editing session. `crates/lumeo-pptx-cli`: the command line
+  (binary `lumeo-pptx`; the crate is `lumeo-pptx-cli` because `lumeo-pptx` is the engine).
   `crates/lumeo-mcp`: the MCP server. `crates/lumeo-py`: the Python package.
 - `tests/corpus`: hostile packages, Paper's MIT eval fixtures for pptx, and one xlsx and one docx fixture that the shared tests open read-only.
 - `bench`: the benchmark scripts, specs and records.
@@ -127,9 +128,9 @@ Gates: `cargo fmt --all --check`, `cargo clippy --workspace --all-targets -- -D 
 The three repositories share one core and are exported from one source, so `lumeo-core` is the same in
 each; parts of the shared source that serve the other formats are compiled out here.
 
-- [`open-xlsx`](https://github.com/openlumeo/open-xlsx): Excel
-- [`open-docx`](https://github.com/openlumeo/open-docx): Word
-- [`open-pptx`](https://github.com/openlumeo/open-pptx): PowerPoint (this repository)
+- [`lumeo-xlsx`](https://github.com/openlumeo/lumeo-xlsx): Excel
+- [`lumeo-docx`](https://github.com/openlumeo/lumeo-docx): Word
+- [`lumeo-pptx`](https://github.com/openlumeo/lumeo-pptx): PowerPoint (this repository)
 
 ## License and credits
 

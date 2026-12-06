@@ -9,4 +9,4 @@ REPO=$(cd ../.. && pwd)
 uv venv --python 3.13 venvs/paper-pptx
 uv pip install --python venvs/paper-pptx/bin/python paper-pptx==0.2.1
 
-(cd "$REPO" && cargo build --release -p open-pptx)
+(cd "$REPO" && cargo build --release -p lumeo-pptx-cli)

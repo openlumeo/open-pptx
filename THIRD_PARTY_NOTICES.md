@@ -1,6 +1,6 @@
 # Third-party notices
 
-open-pptx (Lumeo Office for PowerPoint) is licensed under MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`). It includes or
+lumeo-pptx (Lumeo Office for PowerPoint) is licensed under MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`). It includes or
 uses the following third-party material.
 
 ## Test fixtures

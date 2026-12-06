@@ -1,7 +1,7 @@
-"""Lumeo Office for PowerPoint (open-pptx): let agents edit existing .pptx files safely.
+"""Lumeo Office for PowerPoint (lumeo-pptx): let agents edit existing .pptx files safely.
 
-    import open_pptx
-    doc = open_pptx.open("deck.pptx")
+    import lumeo_pptx
+    doc = lumeo_pptx.open("deck.pptx")
     doc.outline(budget=2000)
     receipt = doc.commit(ops, expect=doc.revision)
     assert doc.verify()["passed"]

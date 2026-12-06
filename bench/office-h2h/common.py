@@ -29,8 +29,8 @@ RESULTS = HERE / "results"
 PAPER_PY = Path(os.environ.get("PAPER_XLSX_PY", str(HERE / "venvs" / "paper" / "bin" / "python")))
 OPENPYXL_PY = Path(os.environ.get("OPENPYXL_PY", str(HERE / "venvs" / "openpyxl" / "bin" / "python")))
 TARGET = Path(os.environ.get("CARGO_TARGET_DIR", str(REPO / "target")))  # as cargo builds
-LUMEO_DEBUG = TARGET / "debug" / "open-pptx"
-LUMEO_RELEASE = TARGET / "release" / "open-pptx"
+LUMEO_DEBUG = TARGET / "debug" / "lumeo-pptx"
+LUMEO_RELEASE = TARGET / "release" / "lumeo-pptx"
 CERTIFY = TARGET / "release" / "examples" / "certify"
 
 
